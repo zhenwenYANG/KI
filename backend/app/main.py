@@ -1,9 +1,9 @@
-from fastapi import FastAPI, UploadFile, File, HTTPException
+from fastapi import FastAPI, UploadFile, File, HTTPException, BackgroundTasks
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
-from typing import Dict, Any, List
+from typing import Dict, Any, List, Optional
 import os
 import io
 import time
@@ -35,6 +35,23 @@ class UploadResponse(BaseModel):
     html_preview_path: str
 
 
+class JobCreatedResponse(BaseModel):
+    job_id: str
+    status: str
+    status_url: str
+    download_url: str
+    preview_url: str
+
+class JobStatusResponse(BaseModel):
+    job_id: str
+    status: str
+    message: Optional[str] = ""
+    graphml_path: Optional[str] = ""
+    preview_path: Optional[str] = ""
+    download_url: Optional[str] = ""
+    preview_url: Optional[str] = ""
+
+
 app = FastAPI(title="Doc-KG Builder")
 
 app.add_middleware(
@@ -50,6 +67,125 @@ app.add_middleware(
 def ensure_dir(path: str) -> None:
     if not os.path.exists(path):
         os.makedirs(path, exist_ok=True)
+
+
+def _status_path(job_id: str) -> str:
+    return os.path.join(settings.STORAGE_DIR, job_id, "status.json")
+
+
+def write_status(job_id: str, **kwargs: Any) -> None:
+    path = _status_path(job_id)
+    ensure_dir(os.path.dirname(path))
+    now_ts = time.time()
+    data: Dict[str, Any] = {"job_id": job_id, "updated_at": now_ts}
+    if os.path.exists(path):
+        try:
+            with open(path, "r", encoding="utf-8") as rf:
+                old = json.load(rf)
+                if isinstance(old, dict):
+                    data.update(old)
+        except Exception:
+            pass
+    if "created_at" not in data:
+        data["created_at"] = now_ts
+    data.update(kwargs)
+    try:
+        with open(path, "w", encoding="utf-8") as wf:
+            json.dump(data, wf, ensure_ascii=False, indent=2)
+    except Exception:
+        pass
+
+
+def read_status(job_id: str) -> Dict[str, Any]:
+    path = _status_path(job_id)
+    if os.path.exists(path):
+        try:
+            with open(path, "r", encoding="utf-8") as rf:
+                obj = json.load(rf)
+                if isinstance(obj, dict):
+                    return obj
+        except Exception:
+            pass
+    return {"job_id": job_id, "status": "unknown"}
+
+
+def _generate_preview_from_nodes(nodes: List[Dict[str, Any]]) -> str:
+    lines: List[str] = ["<div class=\"doc-preview\">"]
+    for n in nodes:
+        try:
+            level = int(n.get("level", 1))
+        except Exception:
+            level = 1
+        level = max(1, min(6, level))
+        title = str(n.get("title", "")).strip()
+        anchor = str(n.get("anchor", "")).strip() or title
+        desc = str(n.get("description", "")).strip()
+        lines.append(f"<h{level} id=\"{anchor}\" data-node-id=\"{anchor}\">{title}</h{level}>")
+        if desc:
+            for para in desc.split("\n\n"):
+                if para.strip():
+                    lines.append(f"<p data-node-id=\"{anchor}\">{para}</p>")
+    lines.append("</div>")
+    return "\n".join(lines)
+
+
+def _run_job_sync(job_id: str, main_path: str, md_path: Optional[str]) -> None:
+    job_dir = os.path.join(settings.STORAGE_DIR, job_id)
+    ensure_dir(job_dir)
+    write_status(job_id, status="running", message="processing")
+    try:
+        # Decide json/md paths
+        json_path: Optional[str] = None
+        md_local_path: Optional[str] = None
+        # main can be .json or .md/.docx
+        ext = os.path.splitext(main_path)[1].lower()
+        if ext == ".json":
+            json_path = main_path
+            md_local_path = md_path
+        else:
+            # if main is markdown-like, we still need a json chunk list; allow None
+            md_local_path = main_path
+            json_path = md_path if (md_path and os.path.splitext(md_path)[1].lower() == ".json") else None
+
+        out_graphml = os.path.join(job_dir, "graph_chunk_entity_relation_副本.graphml")
+
+        if json_path and md_local_path:
+            result = build_graph_from_local(md_local_path, json_path, out_graphml)
+        elif json_path and not md_local_path:
+            # Fallback: treat markdown as empty
+            result = build_graph_from_local(md_path or main_path, json_path, out_graphml)  # type: ignore[arg-type]
+        else:
+            # Minimal path: try parse markdown only path to build using JSON fallback inside
+            # Create a temporary empty JSON file
+            tmp_json = os.path.join(job_dir, "_empty.json")
+            try:
+                with open(tmp_json, "w", encoding="utf-8") as tf:
+                    tf.write("[]")
+            except Exception:
+                pass
+            result = build_graph_from_local(md_local_path or main_path, tmp_json, out_graphml)
+
+        nodes = result.get("nodes", [])
+        # Preview
+        preview_html = _generate_preview_from_nodes(nodes)
+        preview_path = os.path.join(job_dir, "preview.html")
+        try:
+            with open(preview_path, "w", encoding="utf-8") as pf:
+                pf.write(preview_html)
+        except Exception:
+            preview_path = ""
+
+        write_status(
+            job_id,
+            status="success",
+            message="done",
+            graphml_path=out_graphml if os.path.exists(out_graphml) else "",
+            preview_path=preview_path if preview_path and os.path.exists(preview_path) else "",
+            download_url=f"/graphml/{job_id}",
+            preview_url=f"/preview/{job_id}",
+        )
+    except Exception as e:
+        write_status(job_id, status="failed", message=str(e))
 
 
 def sections_to_nodes_edges(sections: List[ParsedSection], file_name: str, content_list: List[Dict[str, Any]] = None) -> Dict[str, Any]:
@@ -434,9 +570,8 @@ def build_graph_from_local(md_path: str, json_path: str, out_path: str) -> Dict[
     return {"nodes": nodes, "edges": edges, "out_path": out_path}
 
 
-@app.post("/upload", response_model=UploadResponse)
-async def upload(file: UploadFile = File(...), md_file: UploadFile = File(None)):
-    file_bytes = await file.read()
+@app.post("/upload", response_model=JobCreatedResponse)
+async def upload(background_tasks: BackgroundTasks, file: UploadFile = File(...), md_file: UploadFile = File(None)):
     file_name = file.filename or "uploaded"
     ext = os.path.splitext(file_name)[1].lower()
 
@@ -448,154 +583,102 @@ async def upload(file: UploadFile = File(...), md_file: UploadFile = File(None))
     ensure_dir(job_dir)
 
     # 保存上传文件到 uploads/{job_id}
+    up_dir = os.path.join(settings.UPLOADS_DIR, job_id)
+    ensure_dir(up_dir)
+    main_path = os.path.join(up_dir, file.filename or "uploaded")
     try:
-        up_dir = os.path.join(settings.UPLOADS_DIR, job_id)
-        ensure_dir(up_dir)
-        # 保存主文件
-        try:
-            await file.seek(0)
-            raw = await file.read()
-            with open(os.path.join(up_dir, file.filename or "uploaded"), "wb") as wf:
-                wf.write(raw)
-        except Exception:
-            pass
-        # 保存 md 文件（如果提供）
-        if md_file is not None:
-            try:
-                await md_file.seek(0)
-                raw_md = await md_file.read()
-                with open(os.path.join(up_dir, md_file.filename or "uploaded.md"), "wb") as wm:
-                    wm.write(raw_md)
-            except Exception:
-                pass
+        await file.seek(0)
+        raw = await file.read()
+        with open(main_path, "wb") as wf:
+            wf.write(raw)
     except Exception:
         pass
+    md_local_path: Optional[str] = None
+    if md_file is not None:
+        try:
+            await md_file.seek(0)
+            raw_md = await md_file.read()
+            md_local_path = os.path.join(up_dir, md_file.filename or "uploaded.md")
+            with open(md_local_path, "wb") as wm:
+                wm.write(raw_md)
+        except Exception:
+            md_local_path = None
 
-    # Parse sections
-    if ext in [".md", ".markdown"]:
-        text = file_bytes.decode("utf-8", errors="ignore")
-        sections = parse_markdown_document(text, file_name)
-        md_titles = {s.title for s in sections if s.level >= 1}
-    elif ext == ".docx":
-        stream = io.BytesIO(file_bytes)
-        sections = parse_docx_document(stream, file_name)
-        md_titles = set()
-    else:
-        # .json: prefer combined LLM structurer when markdown provided
-        text = file_bytes.decode("utf-8", errors="ignore")
-        if md_file is not None:
-            md_bytes = await md_file.read()
-            md_text = md_bytes.decode("utf-8", errors="ignore")
-            md_titles = {s.title for s in parse_markdown_document(md_text, "markdown") if s.level >= 1}
-            sections = infer_sections_from_md_and_json(md_text, text, file_name)
-            if not sections:
-                sections = infer_sections_from_json_path(text, file_name)
-        else:
-            sections = infer_sections_from_json_path(text, file_name)
-            md_titles = set()
-        if not sections:
-            sections = parse_content_list_json(text, file_name)
-        sections = normalize_hierarchy(sections)
-        # Globally fold any TOC-like headings/blocks into a single TOC node description
-        sections = collapse_toc_sections(sections)
-        # Demote anything not appearing in markdown headings (if provided) with overlap guard
-        if md_titles and should_align_with_markdown(sections, md_titles):
-            sections = align_with_markdown(sections, md_titles)
-        # Ensure chapter boundaries are respected even after alignment
-        sections = enforce_numeric_chapter_boundaries(sections)
+    # 写入初始状态并后台处理
+    write_status(job_id, status="pending", message="queued")
+    background_tasks.add_task(_run_job_sync, job_id, main_path, md_local_path)
 
-    # If no headings and LLM enabled, infer structure
-    if ext != ".json":
-        # If there are no headings, prefer paragraph chain mode; else run original enhancement
-        if not document_has_headings(sections):
-            sections = build_paragraph_chain_with_llm(text, file_name)
-        else:
-            sections = await infer_structure_with_llm_if_needed(sections, file_bytes, ext, file_name)
-        sections = normalize_hierarchy(sections)
-        sections = collapse_toc_sections(sections)
-        sections = validate_and_fix_sections(sections)
-        sections = normalize_hierarchy(sections)
-
-    # Build nodes/edges
-    graph_data = sections_to_nodes_edges(sections, file_name)
-    nodes = graph_data["nodes"]
-    edges = graph_data["edges"]
-
-    # Build HTML preview with anchors
-    html_lines: List[str] = ["<div class=\"doc-preview\">"]
-    for sec in sections:
-        if sec.level == 0:
-            # Root doc title as h1
-            html_lines.append(f"<h1 id=\"{sec.anchor}\" data-node-id=\"{sec.anchor}\">{sec.title}</h1>")
-        else:
-            h = max(1, min(6, sec.level))
-            # Render edge lead-in paragraph (parent -> this) if available, so clicking可以映射到边
-            if sec.edge_description:
-                parent_anchor_attr = sec.parent_anchor or ""
-                html_lines.append(
-                    f"<p data-edge-source=\"{parent_anchor_attr}\" data-edge-target=\"{sec.anchor}\">{sec.edge_description}</p>"
-                )
-            html_lines.append(f"<h{h} id=\"{sec.anchor}\" data-node-id=\"{sec.anchor}\">{sec.title}</h{h}>")
-        if sec.content:
-            # simple paragraph rendering; content is plain text
-            for para in sec.content.split("\n\n"):
-                if para.strip():
-                    html_lines.append(f"<p data-node-id=\"{sec.anchor}\">{para}</p>")
-    html_lines.append("</div>")
-    html_lines.append("<script>\n"
-                    "document.addEventListener('click',function(e){\n"
-                    "  var t=e.target;\n"
-                    "  // edge click: paragraph with data-edge-source/target\n"
-                    "  if(t && t.dataset && t.dataset.edgeSource && t.dataset.edgeTarget && window.parent){\n"
-                    "    try{window.parent.postMessage({type:'edgeClick',source:t.dataset.edgeSource,target:t.dataset.edgeTarget},'*');}catch(err){}\n"
-                    "    return;\n"
-                    "  }\n"
-                    "  // node click: bubble up to element with data-node-id\n"
-                    "  while(t && !(t.dataset && t.dataset.nodeId)){t=t.parentElement;}\n"
-                    "  if(t && t.dataset && t.dataset.nodeId && window.parent){\n"
-                    "    try{window.parent.postMessage({type:'headingClick',nodeId:t.dataset.nodeId},'*');}catch(err){}\n"
-                    "  }\n"
-                    "});\n"
-                    "window.addEventListener('message',function(e){try{if(e&&e.data&&e.data.type==='focusAnchor'&&e.data.anchor){var el=document.getElementById(e.data.anchor); if(el){el.scrollIntoView({behavior:'smooth',block:'start'});}}}catch(err){}});\n"
-                    "</script>")
-    html_preview = "\n".join(html_lines)
-
-    html_path = os.path.join(job_dir, "preview.html")
-    with open(html_path, "w", encoding="utf-8") as f:
-        f.write(html_preview)
-
-    # Build GraphML
-    graphml_path = os.path.join(job_dir, "graph_chunk_entity_relation_副本.graphml")
-    build_graphml(nodes, edges, graphml_path)
-
-    return UploadResponse(
+    return JobCreatedResponse(
         job_id=job_id,
-        graphml_path=graphml_path,
-        nodes=[{"id": n["id"], "title": n["title"], "level": n["level"], "anchor": n["anchor"], "description": n.get("description", "")} for n in nodes],
-        edges=[{"sourceId": e["source"], "targetId": e["target"], "description": e["description"]} for e in edges],
-        html_preview_path=html_path,
+        status="pending",
+        status_url=f"/jobs/{job_id}",
+        download_url=f"/graphml/{job_id}",
+        preview_url=f"/preview/{job_id}",
     )
 
 
-@app.post("/build-graph")
-async def build_graph_api(json_file: UploadFile = File(...), md_file: UploadFile = File(...)):
-    """显式接口：同时上传 JSON 与 MD 生成图谱，并保存上传文件到 uploads/{job_id}/。"""
-    resp = await upload(file=json_file, md_file=md_file)
-    # 将上传文件复制到 uploads/{job_id}
+@app.post("/build-graph", response_model=JobCreatedResponse)
+async def build_graph_api(background_tasks: BackgroundTasks, json_file: UploadFile = File(...), md_file: UploadFile = File(...)):
+    """异步接口：上传 JSON 与 MD 后立即返回 job_id，可轮询 /jobs/{job_id} 获取状态。"""
+    job_id = str(uuid.uuid4())
+    job_dir = os.path.join(settings.STORAGE_DIR, job_id)
+    ensure_dir(job_dir)
+
+    # 保存上传文件
+    upload_dir = os.path.join(settings.UPLOADS_DIR, job_id)
+    ensure_dir(upload_dir)
+    json_path = os.path.join(upload_dir, json_file.filename or "content.json")
+    md_path = os.path.join(upload_dir, md_file.filename or "markdown.md")
     try:
-        upload_dir = os.path.join(settings.UPLOADS_DIR, resp.job_id)
-        ensure_dir(upload_dir)
-        for f, name in ((json_file, json_file.filename or "content.json"), (md_file, md_file.filename or "markdown.md")):
-            try:
-                await f.seek(0)
-                data = await f.read()
-                with open(os.path.join(upload_dir, name), "wb") as out_f:
-                    out_f.write(data)
-            except Exception:
-                continue
+        await json_file.seek(0)
+        data = await json_file.read()
+        with open(json_path, "wb") as out_f:
+            out_f.write(data)
     except Exception:
         pass
-    return resp
+    try:
+        await md_file.seek(0)
+        data2 = await md_file.read()
+        with open(md_path, "wb") as out_f2:
+            out_f2.write(data2)
+    except Exception:
+        pass
+
+    # 初始状态并后台跑
+    write_status(job_id, status="pending", message="queued")
+    background_tasks.add_task(_run_job_sync, job_id, json_path, md_path)
+
+    return JobCreatedResponse(
+        job_id=job_id,
+        status="pending",
+        status_url=f"/jobs/{job_id}",
+        download_url=f"/graphml/{job_id}",
+        preview_url=f"/preview/{job_id}",
+    )
+
+
+@app.get("/jobs/{job_id}", response_model=JobStatusResponse)
+async def get_job(job_id: str):
+    st = read_status(job_id)
+    # enrich urls if files exist
+    job_dir = os.path.join(settings.STORAGE_DIR, job_id)
+    graph_path = os.path.join(job_dir, "graph_chunk_entity_relation_副本.graphml")
+    preview_path = os.path.join(job_dir, "preview.html")
+    st.setdefault("download_url", f"/graphml/{job_id}")
+    st.setdefault("preview_url", f"/preview/{job_id}")
+    if os.path.exists(graph_path):
+        st["graphml_path"] = graph_path
+    if os.path.exists(preview_path):
+        st["preview_path"] = preview_path
+    return JobStatusResponse(
+        job_id=job_id,
+        status=str(st.get("status", "unknown")),
+        message=str(st.get("message", "")),
+        graphml_path=str(st.get("graphml_path", "")),
+        preview_path=str(st.get("preview_path", "")),
+        download_url=str(st.get("download_url", "")),
+        preview_url=str(st.get("preview_url", "")),
+    )
 
 
 @app.get("/graphml/{job_id}")
