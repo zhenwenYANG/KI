@@ -1,0 +1,4468 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d11" for="edge" attr.name="created_at" attr.type="long" />
+  <key id="d10" for="edge" attr.name="file_path" attr.type="string" />
+  <key id="d9" for="edge" attr.name="source_id" attr.type="string" />
+  <key id="d8" for="edge" attr.name="keywords" attr.type="string" />
+  <key id="d7" for="edge" attr.name="description" attr.type="string" />
+  <key id="d6" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d5" for="node" attr.name="created_at" attr.type="long" />
+  <key id="d4" for="node" attr.name="file_path" attr.type="string" />
+  <key id="d3" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d2" for="node" attr.name="description" attr.type="string" />
+  <key id="d1" for="node" attr.name="entity_type" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_id" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="markdown_pathmd-root">
+      <data key="d0">markdown_path.md</data>
+      <data key="d1">document</data>
+      <data key="d2">[page_idx=0,4,2,5,6]
+[page_refs=0-0,0-1,0-2,0-3,4-6,2-1,4-1,4-2,4-4,5-1,5-11,6-0]
+[page_idx=0]
+[page_refs=0-0]
+信发平台
+
+[page_idx=0]
+[page_refs=0-1]
+接口
+
+[page_idx=0]
+[page_refs=0-2]
+说明文档
+
+[page_idx=0]
+[page_refs=0-3]
+v2.28
+
+[page_idx=4]
+[page_refs=4-6]
+不认同以上约定的，请勿使用本相关开发文档以及基于本文档涉及之 API 做开发应用</data>
+      <data key="d3">chunk-b2f8e415c31787c4754e25de</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="2024-年-01-月-05-日-4">
+      <data key="d0">2024 年 01 月 05 日</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=2,4]
+[page_refs=2-1,4-1,4-2]
+</data>
+      <data key="d3">chunk-2513dff0a3cc86f0368e7900</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="目录-7">
+      <data key="d0">目录</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=2]
+[page_refs=2-1]
+[page_idx=2]
+[page_refs=2-1]
+安全、保密&amp; access_token 、access_secret ..... ...... .... 5  
+设备登录、管理. ..... 6  
+应用接口.... .......................................................... .... 6  
+3.1 开发约定（必读！重要！勿忽略） ................................................... .... 6  
+3.2 获取 access_token 以及 access_secret ................................................................. ........ 6  
+3.3 查询当前用户设备总数. ......................................................... ..... 10  
+3.4 批量获取设备标识.. .................................................................... ... 11  
+3.5 批量获取设备状态.... ......................................................................................... ...... 12  
+3.6 查询单设备状态...... ........................................................................................ ...... 14  
+3.7 录入设备/删除设备 ..... ........................................................................................ .....15  
+3.8 获取广告数量. .... 16  
+3.9 获取广告列表.. .... 16  
+3.10 新增/编辑广告 .. .................................................................................................. ....18  
+3.11 审核广告 ...... ........................................................................................... ..... 26  
+3.12 删除广告 ..... ..... 27  
+3.13 发布广告计划.. .................................................................................. ..... 28  
+3.14 获取单设备当前广告列表. ................................................................. ... 31  
+3.15 撤销广告 ....... ................................................................................ ....... 32  
+3.16 获取素材数量.. ......................................................................................................... 33  
+3.17 获取素材列表.. ....................................................................................... ... 34  
+3.18 删除素材 ..... .......................................................................................... .... 37  
+3.19 上传素材 .... .... 37  
+3.20 重启设备 ..... .............................. ..... 39  
+3.21 设备改名 ... ..... 39  
+3.22 设备设置 LOGO.. ...40  
+3.23 新建/编辑设备分组. ......................................................................................... ....42  
+3.24 查询设备分组数量. ........................................................................... ....... 43  
+3.25 查询设备分组列表信息.. ................................................................... ...... 43  
+3.26 查询单个设备分组信息. .......................................................................... .... 45  
+3.27 删除设备分组信息. ................................................................... ... 46  
+3.28 查询设备分组的设备数量. .................................................................................... 46  
+3.29 查询设备分组的设备 cMarks.. ..... ........................................................................... ...... 47  
+3.30 添加设备到分组/从分组移除设备.. ... 48  
+3.31 查询跑马灯数量...... ................................................................................. 49  
+3.32 查询跑马灯列表信息...... ............................................................................................... 50  
+3.33 查询单个跑马灯信息.... ................................................................................................. 51  
+3.34 新增/修改跑马灯 ....... ................................................................................................53  
+3.35 删除跑马灯 .......... ........................................................................................................... 54  
+3.36 发布跑马灯...... .............................................................................................................. 54  
+3.37 撤销跑马灯.... ........................................................................................................... 55  
+3.38 休眠、唤醒..... ............................................................................................................. 56  
+3.39 休眠、唤醒计划 ......... ................................................................................................. 57  
+3.40 浏览器浏览正在播放内容.. .............................................................. ...... 59  
+3.41 在线删除单设备发布任务（广告） ........................................................... ..... 59  
+3.42 查询删除单设备发布任务结果. ................................................................ ...... 60  
+3.43 播放、暂停、上一个、下一个 ..................................................................................... 60  
+3.44 纸巾机二维码隐藏... ................................................................ .... 62  
+3.45 获取设备列表.. ................................................................................... ..... 63  
+3.46 获取广告场景参数. ............................................................................... ..... 65  
+3.47 设置设备音量 .... ................................................................ ...... 65  
+3.48 获取设备音量.. ........................................... ..... 66  
+3.49 获取单支广告时间段内播放总次数.... ........................................................ ...... 67  
+3.50 获取单支广告时间段内播放的设备数.. ............................................... ....68  
+3.51 获取单支广告时间段内播放的设备列表.. .... ...................................................... ......69  
+3.52 获取指定设备时间段内在播广告数量 .........................................................................70  
+3.53 获取设备时间段内播放的广告列表. ..................................................................... 71  
+3.54 设备截图. ........................................................................... 73  
+3.55 查询截图执行结果 .......................................................................................................... 73  
+3.56 通过浏览器浏览广告....... ........................................................................................... 74  
+3.57 定时开关机计划... ................................................................................ ...... 75  
+3.58 获取设备列表（扩展） .................................................................................................. 76  
+3.59 获取设备异常信息 .......................................................................................................... 78  
+3.60 查询当前账户人脸数据是否有变化 .............................................................................. 80  
+3.61 查询当前设备人脸数据有变化 ...................................................................................... 81  
+3.62 获取当前人脸汇总数据..... ........................................................................................... 82  
+3.63 获取人脸访问高峰时段 .................................................................................................. 83  
+3.64 获取人脸访问男女比例......... ......................................................................................... 84  
+3.65 获取人脸性别年龄段数据..... ......................................................................................... 86  
+3.66 获取最近的人脸图像数据... ........................................................................................... 88  
+3.67 点播播放.... ......................................................................................... 89  
+3.69 广告更名 ......... ................................................................................................................ 90  
+3.70 素材更名 ......................................................................................................................... 90  
+3.71 获取设备参数. .......................................................................................... ..... 91  
+4、错误码&amp;原因说明 ......... .............................................................................................................92  
+5、附录 ...... .............................................................................................. 93
+6、结束.. 93</data>
+      <data key="d3">chunk-7a03139a0d440d850c328c37</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="前言-12">
+      <data key="d0">前言</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=4]
+[page_refs=4-1,4-2]
+[page_idx=4]
+[page_refs=4-1]
+完整支持本文档全部接口需要信发平台版本不低于 3.88；
+
+[page_idx=4]
+[page_refs=4-2]
+本文档只简要介绍信发平台应用接口相关要点，其他使用说明等知识要点在平台“我的-我的资源”中查阅；</data>
+      <data key="d3">chunk-3835674af38f02bf430fdc66</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="1-安全保密-access_token-access_secret-15">
+      <data key="d0">1、 安全、保密&amp; access_token 、access_secret</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=4]
+[page_refs=4-4]
+[page_idx=4]
+[page_refs=4-4]
+access_token 和 access_secret 关乎账户信息安全，一旦泄露，严重威胁网站安全，后果非常严重，文档拥有者及开发者有义务保障相关信息安全不被泄露，应做到如下几点：</data>
+      <data key="d3">chunk-4e42b91ea631c39571ebd28e</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="2设备登录管理-19">
+      <data key="d0">2、设备登录、管理</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=5]
+[page_refs=5-1]
+[page_idx=5]
+[page_refs=5-1]
+请确保前端设备已成功连接服务器</data>
+      <data key="d3">chunk-f801ee47127a4c5f6e3af38c</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="3应用接口-21">
+      <data key="d0">3、应用接口</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=5,6,7,8,9]
+[page_refs=5-11,6-0,6-1,6-2,6-4,7-0,7-1,7-2,8-1,8-2,8-3,8-4]
+</data>
+      <data key="d3">chunk-eb13a9af67ab05c66bc96577</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="31-开发约定必读重要勿忽略-22">
+      <data key="d0">3.1 开发约定（必读！重要！勿忽略）</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=5]
+[page_refs=5-11]
+3.1.1、安全第一！！！使用本文档所提及之 API 的用户，都有开发能力，有义务和责任通过技术手段保证 access_token 以及 access_secret 等不被泄露，不明文传输、不本地保存，自己部署服务器请用 https 协议以保障通讯安全
+
+3.1.2、使用 HTTP 协议进行信息交互，字符编码统一采用 UTF-8 格式
+
+3.1.2、HTTP 请求方式：post;服务器以 key-value 表单提交方式接收参数
+
+3.1.4、服务器返回结果：json 格式，返回的 json 数据键值对可能有变化增减（retCode必然存在），第三方应用为程序健壮计，取值时最好判断对应字段值
+
+3.15、参数表中，类型一栏声明的定义 int 代表整数类型，string 代表字符串类型,必选一栏"Y"表示该参数不能省略，部分接口参数多，后台可能未对每一个参数都作相关校验，需用户严格按照文档要求调用，否则应用执行结果以及返回值可能不符合预期</data>
+      <data key="d3">chunk-a827b42bd3e9f07f52385291</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="316参数大小写敏感-28">
+      <data key="d0">3.1.6、参数大小写敏感</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=5]
+[page_refs=5-11]
+[page_idx=5]
+[page_refs=5-11]
+获取登录 code $- &gt;$ 登录得到 token 以及 secret $- &gt;$ 获取设备列表-&gt;上传素材-&gt;获取素材列表-&gt;新增广告 $^ { - &gt; }$ 获取广告列表-&gt;发布广告以上步骤中，新增广告需要用到素材信息；发布广告需要用到广告信息以及目标设备信息</data>
+      <data key="d3">chunk-00304f90f2294d1bbc1ded24</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="32-获取-access_token-以及-access_secret-31">
+      <data key="d0">3.2 获取 access_token 以及 access_secret</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=6,7,8,9]
+[page_refs=6-0,6-1,6-2,6-4,7-0,7-1,7-2,8-1,8-2,8-3,8-4,8-5]
+</data>
+      <data key="d3">chunk-b948ffafa7a1a8795245edc3</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="321-获取登录-code-32">
+      <data key="d0">3.2.1 获取登录 code</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=6]
+[page_refs=6-0,6-1,6-2]
+[page_idx=6]
+[page_refs=6-0]
+接口：http://server:port/adc/sdk/user_get_seccode  
+应用参数说明：
+
+[page_idx=6]
+[page_refs=6-1]
+返回说明
+
+[page_idx=6]
+[page_refs=6-2]
+正确调用后的返回示例：   
+{ "result": "success", "code": "173800", "retInfo": "OK", "retCode": 0   
+}</data>
+      <data key="d3">chunk-5d670fd79a8edd7a8e7ba7d1</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="322-获取账户-token-38">
+      <data key="d0">3.2.2 获取账户 token</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=6,7]
+[page_refs=6-4,7-0,7-1,7-2]
+[page_idx=6]
+[page_refs=6-4]
+接口：http://server:port/adc/sdk/user_login  
+应用参数说明：
+
+[page_idx=7]
+[page_refs=7-0]
+调用说明（注意：参数多次出错会锁定不让访问一段时间）
+
+[page_idx=7]
+[page_refs=7-1]
+sign 签名算法伪代码（注意，这里比较特殊，后面其他接口的 sign算法简化了）
+
+[page_idx=7]
+[page_refs=7-2]
+String password_sha $=$ SHA1(md5(password)+username);String password_comb $=$ md5(password_sha+seccode);String sign $=$ md5(username $^ +$ password_comb $^ +$ seccode+timestamp)其中 md5:32 位小写格式， username 是账户名、password 是用户账户密码、 seccode 是 3.2.1 返回的 code值首先账户密码 md5 后和用户名进行 sha1, sha1 的结果接着和 seccode 一起得到 password_comb;最后 username、password_comb、seccode、timestamp 一起 md5 得到 sign</data>
+      <data key="d3">chunk-53fc784122feee1366c9bc9e</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-44">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=7]
+[page_refs=7-4,7-5]
+[page_idx=7]
+[page_refs=7-4]
+正确调用后的返回示例：
+
+[page_idx=7]
+[page_refs=7-5]
+{ "access_token": "a234408-cb99-11esdfsaa2-0fd46949", "result": "success", "secret_expire_time": 7200, "devicecode": "666",   
+"nicnName": "addd", "access_secret": "92078sdfs3ebbecd1fdsdaa", "retInfo": "OK", "userType": "102", "retCode": 0, "tips": "access_secret 勿泄露 勿存储!"</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="323-换取新的-access_token-及-access_secret-48">
+      <data key="d0">3.2.3 换取新的 access_token 及 access_secret</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=8,9]
+[page_refs=8-1,8-2,8-3,8-4,8-5,8-6,8-7,8-8,8-9,9-0,9-1]
+[page_idx=8]
+[page_refs=8-1]
+接口：http://server:port/adc/sdk/user_refresh_token  
+应用参数说明：
+
+[page_idx=8]
+[page_refs=8-2]
+调用说明
+
+[page_idx=8]
+[page_refs=8-3]
+需在 3.2.2 接口返回的过期 secret_expire_time 范围内调用此接口，注意，应用端应定时换取新的 token 及secret，也勿频繁调用此接口(建议比secret_expire_time 值小 1000 即可)，调用太多次，有可能会被锁住
+
+[page_idx=8]
+[page_refs=8-4]
+sign 的生成伪代码参考，后续接口都按此处理（重要：使用接口前请确保已完整知晓 3.1 章节开发约定之内容，否则可能引起不必要之踩坑事件，再次强调，本代码只是sign生成的算法演示，开发者不要在前端中按此处理，建议 sign应由后台生成，access_token 和 access_secret 不要给暴露出去的机会，安全需时刻谨记）
+
+[page_idx=8]
+[page_refs=8-5]
+//用户access_token 实际中应是登录返回得到 String access_token $=$ "9657d408-cb99-11e8-89642-00163e046215";
+
+[page_idx=8]
+[page_refs=8-6]
+//用户access_secret，这里仅仅为了演示调用方法直接暴露了 ，很危险，//实际应用中是登录后返回的//开发人员请慎重，勿执行前端保存、明文传输等任何有泄漏风险的方案String access_secret $=$ "asdfkRJEKMnvmbmFMSFMsdkfk";
+
+[page_idx=8]
+[page_refs=8-7]
+// md5是取字符串md5值函数 32位小写格式String acces_secret_md5 $=$ md5(access_secret);
+
+[page_idx=8]
+[page_refs=8-8]
+//unix时间戳 :整数秒 since 1970,getTimeStamp开发者自行意会//请校准信发服务器时间，差值过大接口会返回失败long timestamp $=$ getTimeStamp();
+
+[page_idx=8]
+[page_refs=8-9]
+//32位通用的md5加密数据String sign $=$ md5(access_token+acces_secret_md5+timestamp);返回说明
+
+[page_idx=9]
+[page_refs=9-0]
+正确调用后的返回示例：
+
+[page_idx=9]
+[page_refs=9-1]
+{ "access_token": "ad7d408-cb99-11esdfsaa2-0fd46949", "result": "success", "secret_expire_time": 7200, "access_secret": "92078sdfsdfss3ebbecd1fdsdaa",   
+"retInfo": "OK",   
+"retCode": 0, "tips": "access_secret 勿泄露 勿存储!"</data>
+      <data key="d3">chunk-a43ead0c32afc40c3523b912</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="33-查询当前用户设备总数-62">
+      <data key="d0">3.3 查询当前用户设备总数</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=9]
+[page_refs=9-3,9-4]
+[page_idx=9]
+[page_refs=9-3]
+接口：http://server:port/adc/sdk/dev_get_devcount
+
+[page_idx=9]
+[page_refs=9-4]
+应用参数说明：</data>
+      <data key="d3">chunk-3f5c405ce8590a18420aef3e</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-66">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=10]
+[page_refs=10-1,10-2]
+[page_idx=10]
+[page_refs=10-1]
+正确调用后的返回示例：   
+{ "result": "success", "count": 2, "retInfo": "OK", "retCode": 0   
+}
+
+[page_idx=10]
+[page_refs=10-2]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="34-批量获取设备标识-70">
+      <data key="d0">3.4 批量获取设备标识</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=10]
+[page_refs=10-4,10-5,10-6]
+[page_idx=10]
+[page_refs=10-4]
+接口：http://server:port/adc/sdk/dev_get_devs_cmarks
+
+[page_idx=10]
+[page_refs=10-5]
+本接口某种情况下可用 3.45 替代
+
+[page_idx=10]
+[page_refs=10-6]
+应用参数说明：</data>
+      <data key="d3">chunk-de846d8ec52ee5b84903af8d</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-75">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=11]
+[page_refs=11-1,11-2]
+[page_idx=11]
+[page_refs=11-1]
+正确调用后的返回示例：
+
+[page_idx=11]
+[page_refs=11-2]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="35-批量获取设备状态-80">
+      <data key="d0">3.5 批量获取设备状态</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=11,12]
+[page_refs=11-4,11-5,11-6,12-0]
+[page_idx=11]
+[page_refs=11-4]
+接口：http://server:port/adc/sdk/dev_get_devs_info
+
+[page_idx=11]
+[page_refs=11-5]
+本接口某种情况下可用 3.45 替代应用参数说明：
+
+[page_idx=11]
+[page_refs=11-6]
+返回说明
+
+[page_idx=12]
+[page_refs=12-0]
+正确调用后的返回示例：</data>
+      <data key="d3">chunk-3826547d38f37b97c510e8e7</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="json-86">
+      <data key="d0">JSON</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=12]
+[page_refs=12-2]
+[page_idx=12]
+[page_refs=12-2]
+参数说明：</data>
+      <data key="d3">chunk-748a254ee563e82bca7d71a3</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="36-查询单设备状态-90">
+      <data key="d0">3.6 查询单设备状态</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=13]
+[page_refs=13-1]
+[page_idx=13]
+[page_refs=13-1]
+接口：http://server:port/adc/sdk/dev_get_devstatus</data>
+      <data key="d3">chunk-b59a3f31657092b3ce93f2c0</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-93">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=13,14]
+[page_refs=13-3,13-4,14-0]
+[page_idx=13]
+[page_refs=13-3]
+正确调用后的返回示例：
+
+[page_idx=13]
+[page_refs=13-4]
+"result": "success",   
+"address": "华夏二路富森大厦",   
+"latitude": "25.156638",   
+"online": 0,   
+"is_lcd_on": 0,   
+"retInfo": "OK",   
+"state": 1,   
+"sn": "MTX8007029",   
+"retCode": 0,   
+"longitude": "128.459289"
+
+[page_idx=14]
+[page_refs=14-0]
+备注：单台设备查询时建议用此接口，效率高</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="37-录入设备删除设备-99">
+      <data key="d0">3.7 录入设备/删除设备</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=14]
+[page_refs=14-2]
+[page_idx=14]
+[page_refs=14-2]
+接口：http://server:port/adc/sdk/dev_register_dev</data>
+      <data key="d3">chunk-813d44ad28721a81096d3b38</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-102">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=14]
+[page_refs=14-4,14-5]
+[page_idx=14]
+[page_refs=14-4]
+正确调用后的返回示例： {"result":"success","retInfo":"OK","retCode":0}
+
+[page_idx=14]
+[page_refs=14-5]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="38-获取广告数量-106">
+      <data key="d0">3.8 获取广告数量</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=15]
+[page_refs=15-1]
+[page_idx=15]
+[page_refs=15-1]
+接口： http://server:port/adc/sdk/advert_get_itemcount</data>
+      <data key="d3">chunk-92251e5dbf61e866ca9e0d2d</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-109">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=15]
+[page_refs=15-3,15-4]
+[page_idx=15]
+[page_refs=15-3]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retInfo": "success",   
+"retCode": 0,   
+"itemCount": 1057   
+}
+
+[page_idx=15]
+[page_refs=15-4]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="39-获取广告列表-113">
+      <data key="d0">3.9 获取广告列表</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=15]
+[page_refs=15-6]
+[page_idx=15]
+[page_refs=15-6]
+http://server:port/adc/sdk/advert_get_itemlist</data>
+      <data key="d3">chunk-de89e59dcbf690d27bc770c0</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-117">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=16,17]
+[page_refs=16-1,16-2,17-0,17-1]
+[page_idx=16]
+[page_refs=16-1]
+正确调用后的返回示例：
+
+[page_idx=16]
+[page_refs=16-2]
+"result": "success",   
+"showCount": 10,   
+"retInfo": "success",   
+"retCode": 0,   
+"currentPage": 1,   
+"itemCount": 2 ,   
+"itemList": [ { "upTime": "2020-04-26 10:11:38", "rowNo": 1, "itemName": "测试图片视频混播广告 1", "needAudit": 1, "auditStatus": 0, "allFileSize": "9973250", "id": "1789861689@88@77@000001", "sTime": 40, "thumbnails": "http://abc.pvtest.cn:803/Public/Uploads/20190101/01zxxa.jpg", "userName": "满天星", "resolution": "1920\*1080" }, { "upTime": "2020-04-26 10:11:37", "rowNo": 2, "itemName": "测试图片视频混播广告 2", "needAudit": 1, "auditStatus": 0, "allFileSize": "9973250", "id": "1789728522@88@77@000001", "sTime": 40, "thumbnails": "http://www.mtstar.online:6080/adc/i/20190812/_1565578896420682493584@482@77@000001.png",
+
+[page_idx=17]
+[page_refs=17-0]
+"userName": "满天星", "resolution": " $1 9 2 0 \times 1 0 8 0 ^ { \cdot }$ " }, 1 }
+
+[page_idx=17]
+[page_refs=17-1]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="310-新增编辑广告-123">
+      <data key="d0">3.10 新增/编辑广告</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=17,18,19]
+[page_refs=17-3,18-0,18-1,18-2,18-3,18-4,18-5,19-0,19-1]
+[page_idx=17]
+[page_refs=17-3]
+http://server:port/adc/sdk/advert_edit_item应用参数说明：
+
+[page_idx=18]
+[page_refs=18-0]
+调用示例 js 代码（仅仅是举例，虽多但不复杂，请开发者静下心来理解后灵活运用；本接口参数巨多，服务器端不方便一一做参数合法性完整性验证，由此给开发者带来一些隐患，开发者在此需高度警觉！但以下示例代码已经经过验证，如你在实际运用遇到不符合预期之异常，请首先自我纠错，注意严格区分大小写，层级关系不要错位，示例中用到的对应元素的参数不要自我做主轻易省略;否则可能导致发布到前端设备后不能解析&amp;播放等异常。建议用到的元素部分整段 copy 示例代码后再修改赋值，过往案例中出现若干起不符合预期之现象导致耽误进度最后花去若干精力排查结果都是不细心所致，切记应高度警觉可免后续填坑之烦恼）：
+
+[page_idx=18]
+[page_refs=18-1]
+function do_test_sdk_edit_advert(){//itemId为空，则为新建 ，为有意义的广告id，则为编辑，其他无意义的值，则会返回失败var itemId = "";
+
+[page_idx=18]
+[page_refs=18-2]
+//以两个分屏元素(左右分屏)一个广告举例var scene $= \ \{ \}$ ;
+
+[page_idx=18]
+[page_refs=18-3]
+/\*元素数目，用户如果为素材全屏的节目，一般设置为1，  
+$^ { * * }$ 以下为演示接口能力，故意设置N分屏（下述一个有x,y.w.h属性的元素可理解为一个分屏）$^ { * * }$ 更多分屏，用户可自行理解处理  
+$^ { * * } /$   
+scene.elementcount $= ~ 7$ ;
+
+[page_idx=18]
+[page_refs=18-4]
+//广告名称scene.scenename $=$ "测试图片视频混播广告";
+
+[page_idx=18]
+[page_refs=18-5]
+//时长，秒；这个参数很重要,限定场景时间，这个时间是这个广告播放的时间  
+//假如场景内存在100秒的视频，若此值为40，则后60秒视频不会播  
+//一般情况用户根据广告内元素完整展示一轮的最小时长来给  
+scene.scenetime $= 4 0$ ; //很重要，整个场景播放时间，整个广告节目的播放时长受此控制，请理解后赋值/\*\*  
+$^ *$ 以下为广告节目屏幕分辨率参数，此参数具有设备无关性---和前端设备实际屏幕分辨率大小无关，$^ *$ 包括后面的元素位置仅仅为广告的“设计空间”坐标系参数，  
+$^ *$ 实际播放时会等比例映射到是设备的实际屏幕坐标系上去  
+\*\*/  
+//固定，自定义设计坐标系分辨率  
+scene.screen_orientation $= 2$ ;  
+scene.width $=$ 1920;  
+scene.height $\qquad = \ 1 6 8 0$ ;
+
+[page_idx=19]
+[page_refs=19-0]
+//广告的封面图片，类似缩略图概念，无此值，则默认用元素1的素材1的第一张图缩略图作为广告缩略图scene.coverpage $=$ "http://abc.pvtest.cn:803/Public/Uploads/20190101/01zxxa.jpg";
+
+[page_idx=19]
+[page_refs=19-1]
+//以下元素参数scene.datalist $=$ new Array();</data>
+      <data key="d3">chunk-99cd2b8fd7c1463fd2e480fc</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="元素1-136">
+      <data key="d0">//元素1</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=19,20]
+[page_refs=19-3,19-4,20-0,20-1,20-2,20-3]
+[page_idx=19]
+[page_refs=19-3]
+var element1 $= \ \{ \}$ ;
+
+[page_idx=19]
+[page_refs=19-4]
+$/ / \ x , \ y ,$ 、width、height 元素位置坐标，用户自行设置正确空间位置，请勿溢出element1. $\qquad \mathbf { \boldsymbol { x } } \ = \ \mathbf { \boldsymbol { \theta } }$ ;  
+element1. $\begin{array} { r } { \mathsf { y } ~ = ~ \mathsf { \pmb { \theta } } . } \end{array}$ ;  
+element1.width $\qquad \mathtt { 9 6 6 }$ ;  
+element1.height $= \ 1 6 8 0$ ;element1.delay $= 5$ ;  
+element1.curimglist $=$ new Array();  
+//素材1，假定为 图片  
+var mat1 $= \ \{ \}$ ;  
+mat1.type $=$ "img";// img 表示图片类型  
+//源文件 url  
+mat1.source $=$ "http://www.mtstar.online:6080/adc/i/20190812/1565578896420682493584@482@77@000001.jpg";//缩略图 url，不能省，没有就以source值填充  
+mat1.src $=$ "http://www.mtstar.online:6080/adc/i/20190812/_1565578896420682493584@482@77@000001.png";mat1.name $=$ "图片1";  
+mat1._long $= 5$ ;  
+mat1.mh $=$ 0; //不能少！素材存储区编号、存于满天星的素材，则使用素材的mh，否则一律为0mat1.id $=$ ""; $/ /$ 源文件id,互联网素材（ $m h = = 0$ ）此值为空，满天星（mh&gt;0）素材此值为素材idmat1.fileSize $=$ 16467; // 源文件大小, long型  
+element1.curimglist.push(mat1);//素材2，假定为视频  
+var mat2 $= \ \{ \}$ ;  
+mat2.type $=$ "video";// video 表示视频类型
+
+[page_idx=20]
+[page_refs=20-0]
+//源文件 urlmat2.source $=$ "http://www.mtstar.online:6080/adc/v/20200325/48713207575@78@77@000001.mp4";
+
+[page_idx=20]
+[page_refs=20-1]
+//缩略图 url，不能省mat2.src $=$ "http://www.mtstar.online:6080/adc/v/20200325/48713207575@78@77@000001.jpg";
+
+[page_idx=20]
+[page_refs=20-2]
+mat2.name $=$ "视频1";  
+mat2._long $= ~ 3 5$ ; //视频的时长  
+mat2.mh $=$ 0; //不能少！素材存储区编号、存于满天星的素材，则使用素材的mh，否则一律为0mat2.id $=$ ""; // 源文件id,互联网素材（mh $\scriptstyle = = 0$ ）此值为空，满天星（mh&gt;0）素材此值为素材idmat2.fileSize $=$ 9860593; // 源文件大小, long型  
+element1.curimglist.push(mat2);
+
+[page_idx=20]
+[page_refs=20-3]
+scene.datalist.push(element1);</data>
+      <data key="d3">chunk-8868d817d8a85090046b497c</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="元素2-屏幕右部分-146">
+      <data key="d0">//元素2 屏幕右部分</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=20,21,22,23,24]
+[page_refs=20-5,20-6,20-7,21-0,21-1,21-2,21-3,22-0,22-1,22-2,22-3,23-0]
+[page_idx=20]
+[page_refs=20-5]
+var element2 $= \ \{ \}$ ;element2.x $\begin{array} { r l } { \zeta } &amp; { { } = } \end{array}$ 960;element2 $\mathbf { \partial } \cdot \mathbf { y } = \mathbf { \partial } \theta$ ;element2.width $\qquad \mathtt { 9 6 6 }$ ;element2.height $= \ 1 6 8 0$ ;element2.delay $= 5$ ;element2.curimglist $=$ new Array();//素材3 图片var mat3 $= \ \{ \}$ ;mat3.type $=$ "img";// img 表示图片类型  
+//源文件 url  
+mat3.source $=$ "http://www.mtstar.online:6080/adc/i/20190812/1565578896420682493584@482@77@000001.jpg";
+
+[page_idx=20]
+[page_refs=20-6]
+缩略图 url，不能省，没有就以source值填充mat3.src $=$ "http://www.mtstar.online:6080/adc/i/20190812/_1565578896420682493584@482@77@000001.png";
+
+[page_idx=20]
+[page_refs=20-7]
+mat3.name $=$ "图片 $2 "$ ;mat3._long $= 5$ ;mat3.mh $=$ 0; //不能少！素材存储区编号、存于满天星的素材，则使用素材的mh，否则一律为0  
+mat3.id $=$ ""; $/ /$ 源文件id,互联网素材（ $m h = = 0$ ）此值为空，满天星（ $m h &gt; 0$ ）素材此值为素材idmat3.fileSize $=$ 16467; $/ /$ 源文件大小, long型element2.curimglist.push(mat3);//素材4图片  
+var mat4 $= \ \{ \}$ ;  
+mat4.type $=$ "img";// video 表示图片类型  
+//源文件 url  
+mat4.source $=$ "http://www.mtstar.online:6080/adc/i/20191211/1576025442590486732584@482@77@000001.jpg";
+
+[page_idx=21]
+[page_refs=21-0]
+//缩略图 url，不能省，没有就以source值填充mat4.src $=$ "http://www.mtstar.online:6080/adc/i/20191211/_1576025442590486732584@482@77@000001.png";
+
+[page_idx=21]
+[page_refs=21-1]
+mat4.name $=$ "图片3";mat4._long $= 5$ ;mat4.mh $=$ 0; //不能少！素材存储区编号、存于满天星的素材，则使用素材的mh，否则一律为0mat4.id $=$ ""; // 源文件id,互联网素材（ $m h = = 0$ ）此值为空，满天星（mh&gt;0）素材此值为素材idmat4.fileSize $=$ 79723; // 源文件大小, long型element2.curimglist.push(mat4);scene.datalist.push(element2);
+
+[page_idx=21]
+[page_refs=21-2]
+//元素3背景音乐， 背景音乐的xy宽高固定 一个广告内最多一个music元素，用户自己拿捏var element3 $= \ \{ \}$ ;element $\mathbf { \partial } ^ { 3 } \cdot \mathbf { x } \ = \ \mathbf { \partial } \theta$ ;element3. $\begin{array} { r l } { \mathbf { y } } &amp; { { } = \mathbf { \Phi } ~ \mathbf { \theta } } \end{array}$ ;element3.width $= 5 0$ ;element3.height $= 5 0$ ;element3.type $=$ "music";// music 表示音频类型 有此值表无窗体背景音乐元素，无此值默认为img-videoelement3.curimglist $=$ new Array();//素材3 图片var mat5 $= \ \{ \}$ ;mat5.type $=$ "music";// music 表示音频类型  
+//源文件 url  
+mat5.source $=$ "http://www.mtstar.online:6080/adc/a/20190523/1558609770991795579829@78@77@000001.mp3";mat5.name $=$ "音乐";mat5._long $=$ 155 ; //时长，秒mat5.mh $=$ 0; //不能少！素材存储区编号、存于满天星的素材，则使用素材的mh，否则一律为0  
+mat5.id $=$ ""; // 源文件id,互联网素材（ $m h = = 0$ ）此值为空，满天星（ $m h &gt; 0$ ）素材此值为素材idmat5.fileSize $=$ 6184788; // 源文件大小, long型element3.curimglist.push(mat5);scene.datalist.push(element3);
+
+[page_idx=21]
+[page_refs=21-3]
+//元素4文本， 在最新版本中此文本方式已被废弃（此方式不友好,建议用后面的新文本方式）var element4 $= \ \{ \}$ ;element4. $\qquad \mathbf { \boldsymbol { x } } \ = \ \mathbf { \boldsymbol { \theta } }$ ;
+
+[page_idx=22]
+[page_refs=22-0]
+element4. $\mathbf { \nabla } \cdot \mathbf { y } ~ = ~ \mathbf { \nabla } \theta$ ;  
+element4.width $= ~ 1 9 2 6$ ;  
+element4.height $= ~ 1 2 0$ ; //这个高度是显示区域高度，请注意后面的fontsize比较大的话，此值应相应调整element4.type $=$ "text";// text 表示文本类型  
+element4.content $=$ "测试文本元素"; //文本内容  
+element4.fontsize $= ~ 1 6 0$ ; //字体大小，注意，这个字体大小是设备端的字体大小  
+element4.bgcolor $=$ '#ffffff'; //背景颜色  
+element4.transparent $\mathit { \Theta } = \mathit { \Theta } \mathtt { 1 }$ ; //文本是否透明 1：透明；0 不透明  
+element4.txtcolor $=$ '#000000'; //文本颜色  
+element4.txtmovetype $\qquad = \ 0$ ; //滚动模式 0：静态、1：向左、2：向右、3：向上  
+element4.txtmovespeed $\mathbf { \lambda } = \mathbf { \lambda } \mathbf { 1 }$ ; //移动速度 5:超快、4：快；3：正常、2、慢、1：超慢  
+element4.txtreadtext $\qquad = \ 0$ ; //固定  
+element4.fontJustify $\ c = ~ 2$ ; $^ { \prime \prime \ 1 }$ :居左、2：居中、3：居右  
+scene.datalist.push(element4);//元素5网页元素，webpage  
+var element5 $= \ \{ \}$ ;  
+element5. $\times \ =$ 100;  
+element5. $\begin{array} { r l } { \boldsymbol { y } ~ = ~ } &amp; { { } 1 0 \boldsymbol { \theta } } \end{array}$ ;  
+element5.width $\qquad = ~ 6 6 \theta$ ;  
+element5.height $\qquad = ~ 6 6 \theta$ ;  
+element5.type $=$ "webpage";// webpage网页元素  
+element5.curimglist $=$ new Array();  
+//网址  
+var mat6 $= \ \{ \}$ ;  
+mat6.type $=$ "webpage";// webpage 表示网页类型  
+mat6.url $=$ "http://www.baidu.com";//网址  
+mat6.style $=$ "0"; //style 0:移动版；1：电脑版  
+mat6._long $= 5$ ; //切换时间，单位分钟 ，多个mat时生效,表示间隔多久加载下一个网址
+
+[page_idx=22]
+[page_refs=22-1]
+//tool 是否带导航栏，0：不带，1：有导航栏按钮比如回主页上一页下一页按钮之类，用于触摸返回之类的需求mat6.tool $\qquad = \quad { \boldsymbol { \theta } }$ ;element5.curimglist.push(mat6);
+
+[page_idx=22]
+[page_refs=22-2]
+scene.datalist.push(element5);
+
+[page_idx=22]
+[page_refs=22-3]
+//元素6流媒体元素，streammediavar element6 $= \{ \}$ ;  
+element6.x $=$ 300;  
+element6. $\begin{array} { r l } { . { \tt y } = } &amp; { { } 3 \theta \theta } \end{array}$ ;  
+element6.width $= ~ 4 0 0$ ;  
+element6.height $= ~ 4 0 0$ ;element6.type $=$ "streamMedia";// 表流媒体元素  
+element6.curimglist $=$ new Array();  
+//网址  
+var mat7 = {};  
+mat7.type $=$ "streamMedia";// 表流媒体  
+mat7.url $=$ "http://www.cctv.com/live/live13";//流媒体url 举例而已mat7.name $=$ "cctv13"; //名称  
+mat7.long_sec $=$ 300 ; //播放时长 秒  
+element6.curimglist.push(mat7);var mat8 $=$ {}; // 一个元素可多个流媒体切换 ，按long_sec时间来切换mat8.type $=$ "streamMedia";// 表流媒体  
+mat8.url $=$ "rtmp://www.cctv.com/live/live5";//流媒体url 举例而已mat8.name $=$ "cctv5"; //名称  
+mat8.long_sec $\ = \ 3 6 0$ ; //播放时长 秒  
+element6.curimglist.push(mat8);  
+scene.datalist.push(element6);
+
+[page_idx=23]
+[page_refs=23-0]
+//元素7 新文本，新文本前后端视觉效果更一致，建议用到文本的地方采用新文本var element7 $= \ \{ \}$ ;element7. $\qquad \mathbf { \boldsymbol { x } } \ = \ \mathbf { \boldsymbol { \theta } }$ ;element7.y $=$ 200;element7.width $= ~ 1 9 2 6$ ;element7.height $= \ 1 6 0$ ; //这个高度是显示区域高度，请注意要保证高度需容得下一个字的高度element7.type $=$ "text1";// text1 表示新文本类型，新文本字体大小element7.content $=$ "测试文本元素"; //文本内容
+
+[page_idx=23]
+[page_refs=23-1]
+//fontsize 这个取值范围2\~32，表示新文本组件宽度范围内字数，数值越小字越大  
+element7.fontsize $\ l = \ 1 6$ ; element7.bgcolor $=$ '#ffffff'; //背景颜色element7.transparent $\mathit { \Theta } = \mathit { \Theta } \mathtt { 1 }$ ; //文本是否透明 1：透明；0 不透明element7.txtcolor $=$ '#000000'; //文本颜色element7.txtmovetype $\qquad = \ 0$ ; //滚动模式 0：静态、1：向左、2：向右、3：向上element7.txtmovespeed $\mathbf { \lambda } = \mathbf { \lambda } \mathbf { 1 }$ ; //移动速度 5:超快、4：快；3：正常、2、慢、1：超慢element7.txtreadtext $\qquad = \ 0$ ; //固定element7.fontJustify $\ c = ~ 2$ ; // 1:居左、2：居中、3：居右element7.fontJustify $\ c = ~ 2$ ; // 1:居左、2：居中、3：居右//有多行或者滚动效果或分页情况下，单页文本停顿时间，-1表示前端设备自动计算element7.txtDisplayDuration $\begin{array} { r l } { \mathbf { \Psi } = } &amp; { { } - \mathbf { 1 } } \end{array}$ ;  
+scene.datalist.push(element7);
+
+[page_idx=24]
+[page_refs=24-0]
+var str_scene $=$ JSON.stringify(scene); //转为字符串 //用户token var access_token $=$ "9657d408-cb99-11e8-89642-00163e046215";
+
+[page_idx=24]
+[page_refs=24-1]
+//用户secret，这里仅仅为了演示调用方法直接暴露了 ，很危险，开发人员请慎重，勿明文显示暴露var access_secret $=$ "a733613";
+
+[page_idx=24]
+[page_refs=24-2]
+// hex_md5是取字符串md5值 var acces_secret_md5 $=$ hex_md5(access_secret);
+
+[page_idx=24]
+[page_refs=24-3]
+//unix时间戳 :秒 since 1970，请校准信发服务器时间，差值过大接口会返回失败var timestamp $=$ getTimeStamp();
+
+[page_idx=24]
+[page_refs=24-4]
+var sign $=$ hex_md5(access_token+acces_secret_md5+timestamp);
+
+[page_idx=24]
+[page_refs=24-5]
+\$.ajax({ type: "POST", url: 'sdk/advert_edit_item.do', data: {access_token:access_token,timestamp:timestamp,sign:sign, itemId:itemId,scene:str_scene}, dataType:'json', cache: false, success: function(data){ $\mathbf { i } \mathsf { f } ( \ " { \mathsf { s u c c e s s } } ^ { \prime \prime } = = \mathsf { d a t a } . \mathsf { r e s u l t } ) \left\{ \right.$ console.log("success！ advert id:"+data.id); }else { console.log("failed! retInfo:"+data.retInfo); } } }); //end ajax }</data>
+      <data key="d3">chunk-5ee406f74a8e84d632112425</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-172">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=24,25]
+[page_refs=24-7,25-0]
+[page_idx=24]
+[page_refs=24-7]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retInfo": "success",   
+"retCode": 0,   
+"id": "1789861689@88@77@000001"
+
+[page_idx=25]
+[page_refs=25-0]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="311-审核广告-177">
+      <data key="d0">3.11 审核广告</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=25]
+[page_refs=25-2]
+[page_idx=25]
+[page_refs=25-2]
+http://server:port/adc/sdk/advert_audit_items</data>
+      <data key="d3">chunk-38e62fba690d3ce4ffebf220</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-180">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=25,26]
+[page_refs=25-4,25-5,26-0]
+[page_idx=25]
+[page_refs=25-4]
+正确调用后的返回示例：
+
+[page_idx=25]
+[page_refs=25-5]
+{ "result": "success",   
+"retInfo": "success",   
+"retCode": 0,   
+"row": 2   
+}
+
+[page_idx=26]
+[page_refs=26-0]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="312-删除广告-185">
+      <data key="d0">3.12 删除广告</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=26]
+[page_refs=26-2]
+[page_idx=26]
+[page_refs=26-2]
+http://server:port/adc/sdk/advert_del_items</data>
+      <data key="d3">chunk-7fc1f0920b5ec4abb74e64f8</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-188">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=26]
+[page_refs=26-4,26-5,26-6]
+[page_idx=26]
+[page_refs=26-4]
+正确调用后的返回示例：
+
+[page_idx=26]
+[page_refs=26-5]
+{ "result": "success", "retInfo": "success", "retCode": 0,   
+}
+
+[page_idx=26]
+[page_refs=26-6]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="313-发布广告计划-193">
+      <data key="d0">3.13 发布广告计划</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=27]
+[page_refs=27-1]
+[page_idx=27]
+[page_refs=27-1]
+接口：http://server:port/adc/sdk/advert_dist_items应用参数说明：</data>
+      <data key="d3">chunk-aac9b4c5cf77cc985dd4e9a9</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="调用js示例代码-197">
+      <data key="d0">调用js示例代码：</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=28,29]
+[page_refs=28-1,28-2,28-3,28-4,28-5,29-0]
+[page_idx=28]
+[page_refs=28-1]
+function do_test_sdk_send_advert_items(){//用户tokenvar access_token $=$ "6547d408-cb99-11e8-bbc2-00163e046235";//用户secret，这里仅仅为了演示调用方法直接暴露了 ，很危险，开发人员请慎重，勿明文显示暴露var access_secret $=$ "a733613";  
+var acces_secret_md5 $=$ hex_md5(access_secret);
+
+[page_idx=28]
+[page_refs=28-2]
+//unix时间戳 :秒 since 1970，请校准信发服务器时间var timestamp $=$ getTimeStamp();var sign $=$ hex_md5(access_token+acces_secret_md5+timestamp);
+
+[page_idx=28]
+[page_refs=28-3]
+//自定义名字，请用有意义的名称，方便查询发布详情,单个广告的话建议直接借用广告名var itemName $=$ "发布计划-test";
+
+[page_idx=28]
+[page_refs=28-4]
+//目标播放设备标识码；多个以英文,分割var cMarks $=$ "44:EF:BF:0E:86:8B,64:EF:BF:0E:86:8B//待发布的广告，多个以英文,分割var itemIds $=$ "2053836713@88@77@000001,2053836713@88@77@000001";
+
+[page_idx=28]
+[page_refs=28-5]
+//以下四个参数 表示起\~止日期内 的开始\~结束时间段内播放  
+var sDate $=$ "2020-04-19"; //开始日期  
+var eDate $=$ "2020-05-19"//结束日期  
+var beginTime $=$ "00:00:00"; //开始时间  
+var endTime $=$ "23:59:59"; //结束时间  
+// 每天播放限定次数playtimetype $= =$ 10时候有效var playCount $\qquad = \ 1 8 \theta$ ;  
+// 最小播放间隔，单位秒，playtimetype $= = 1$ 10时候有效var interval_second $= ~ 6 \theta ^ { * } 5$ ;  
+/\* playtimetype $= = 1 0$ :广告每隔设定时间间隔按天最多播放N次playtimetype $\ l = \ l = 1$ 普通播放，在有效时间内有空闲时间就播放，$^ *$ 此值为1时，playCount和interval_second无效$^ { * * } /$   
+var playtimetype $= ~ 1 0$ ;
+
+[page_idx=29]
+[page_refs=29-0]
+/\* pType $\scriptstyle = = 0$ 追加模式, pType $\scriptstyle = = \ 1$ 替换模式(下载完等待在播节目结束再替换); pType $= = 2$ 下载完立即替换特殊应用模式 pType $^ { 1 = 3 }$ 清除模式， $^ { * } /$ var pType $\qquad = \ 0$ ; \$.ajax({ type: "POST", url: 'sdk/advert_dist_items.do', data: {access_token:access_token,timestamp:timestamp,sign:sign, cMarks:cMarks,itemIds:itemIds,itemName:itemName, sDate:sDate,eDate:eDate,beginTime:beginTime,endTime:endTime, playtimetype:playtimetype,playCount:playCount, interval_second:interval_second,pType:pType }, dataType:'json', cache: false, success: function(data){ $\mathbf { i } \mathsf { f } ( " \theta ^ { \ " } \ = \ \mathsf { d a t a } . \mathsf { r e t } { \mathsf { C o d e } } ) \left\{ \begin{array} { r l } \end{array} \right.$ console.log("success"); }else { console.log("failed:"+data.retInfo); } } }); //end ajax }</data>
+      <data key="d3">chunk-1cbed2e11dfce721c8f55f96</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-207">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=29]
+[page_refs=29-2,29-3]
+[page_idx=29]
+[page_refs=29-2]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retInfo": "success",   
+"retCode": 0,   
+}
+
+[page_idx=29]
+[page_refs=29-3]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="314-获取单设备当前广告列表-211">
+      <data key="d0">3.14 获取单设备当前广告列表</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=30]
+[page_refs=30-1]
+[page_idx=30]
+[page_refs=30-1]
+http://server:port/adc/sdk/dev_get_dev_advertlist</data>
+      <data key="d3">chunk-d0e6028fe5b252886801f726</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-214">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=30,31]
+[page_refs=30-3,30-4,31-0]
+[page_idx=30]
+[page_refs=30-3]
+正确调用后的返回示例：
+
+[page_idx=30]
+[page_refs=30-4]
+{ "retCode": 0 "result": "success", "count": 2, "retInfo": "OK", "list": [ { "playtimetype": 10,   
+"interval_second": 300,   
+"playCount": 180, "userName": "满天星", "sDate": "2020-04-19",   
+"eDate": "2020-05-19", "beginTime": "00:00:00", "endTime": "23:59:59", "createTime": "2020-04-19 11:22:33", "name": "发布计划-test", "pType": "add", "progress": "0%", "status": 0，   
+"id": "aaaskfkfksdkf"，   
+"itemId": "bbbkfkfksdkf" }, { "playtimetype": 1,   
+"interval_second": 300, "playCount": 180, "userName": "满天星", "itemList": "2053836713@88@77@000001,2053836713@88@77@000001", "sDate": "2020-04-19", "beginTime": "00:00:00", "endTime": "23:59:59", "eDate": "2020-05-19", "createTime": "2020-04-19 11:22:33", "name": "发布计划-test", "pType": "add", "progress": "100%", "status": 4,   
+"id": "ccckfkfksdkf"，   
+"itemId": "dddkfkfksdkf" } ]
+
+[page_idx=31]
+[page_refs=31-0]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="315-撤销广告-220">
+      <data key="d0">3.15 撤销广告</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=31]
+[page_refs=31-2,31-3]
+[page_idx=31]
+[page_refs=31-2]
+本接口需前端设备 APK 版本不低于 498http://server:port/adc/sdk/advert_revoke_item
+
+[page_idx=31]
+[page_refs=31-3]
+应用参数说明：</data>
+      <data key="d3">chunk-baf662b2175cf1b3a84b1891</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-225">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=32]
+[page_refs=32-1,32-2]
+[page_idx=32]
+[page_refs=32-1]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retCode": 0   
+}
+
+[page_idx=32]
+[page_refs=32-2]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="316-获取素材数量-229">
+      <data key="d0">3.16 获取素材数量</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=32]
+[page_refs=32-4]
+[page_idx=32]
+[page_refs=32-4]
+接口：http://server:port/adc/sdk/material_get_itemcount</data>
+      <data key="d3">chunk-52e362e3453cfce8ee6a1966</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-233">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=33]
+[page_refs=33-1,33-2]
+[page_idx=33]
+[page_refs=33-1]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retInfo": "success",   
+"retCode": 0,   
+"itemCount": 4097,   
+"itemType":4   
+}
+
+[page_idx=33]
+[page_refs=33-2]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="317-获取素材列表-237">
+      <data key="d0">3.17 获取素材列表</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=33]
+[page_refs=33-4]
+[page_idx=33]
+[page_refs=33-4]
+http://server:port/adc/sdk/material_get_itemlist</data>
+      <data key="d3">chunk-6f2b5476fae3d7250db5c0b5</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-241">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=34,35]
+[page_refs=34-1,34-2,35-0,35-1]
+[page_idx=34]
+[page_refs=34-1]
+正确调用后的返回示例：
+
+[page_idx=34]
+[page_refs=34-2]
+"result": "success",   
+"showCount": 2,   
+"itemList": [ { "rowNo": 1, "id": "4216566543@000001", "itemName": "QQ 短视频 20190620154650", "filePath": "http://192.168.3.215:6080/adc/uf/v/20200429/4216563790@88@77@000001.mp4", "mh": 322, "tsc": 4, "fileSize": "2703161", "sTime": 6, "duration": 5043, "thumbnails": "http://192.168.3.215:6080/adc/uf/v/20200429/4216563790@88@77@000001.jpg", "upTime": "2020-04-29 16:56:08", "itemType": 4, "itemReady": 1, "resolution": "720x1280" }, { "rowNo": 2, "id": "5509884880@000001", "itemName": "490A06308", "filePath": "http://192.168.3.215:6080/adc/uf/v/20200327/5509871543@88@77@000001.mp4", "mh": 322, "tsc": 4, "fileSize": "6659876", "sTime": 21, "duration": 20011, "thumbnails": "http://192.168.3.215:6080/adc/uf/v/20200327/5509871543@88@77@000001.
+
+[page_idx=35]
+[page_refs=35-0]
+"upTime": "2020-03-27 20:31:38", "itemType": 4, "itemReady": 1, "resolution": "1280x720" 1 ], "retInfo": "success", "retCode": 0, "currentPage": 1, "itemCount": 2
+
+[page_idx=35]
+[page_refs=35-1]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="318-删除素材-248">
+      <data key="d0">3.18 删除素材</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=36]
+[page_refs=36-1]
+[page_idx=36]
+[page_refs=36-1]
+http://server:port/adc/sdk/material_del_items</data>
+      <data key="d3">chunk-6f988f8da3839ea398dd8bb8</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-251">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=36]
+[page_refs=36-3,36-4,36-5]
+[page_idx=36]
+[page_refs=36-3]
+正确调用后的返回示例：
+
+[page_idx=36]
+[page_refs=36-4]
+{ "result": "success", "retInfo": "success", "retCode": 0,   
+}
+
+[page_idx=36]
+[page_refs=36-5]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="319-上传素材-256">
+      <data key="d0">3.19 上传素材</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=36,37]
+[page_refs=36-7,36-8,37-0]
+[page_idx=36]
+[page_refs=36-7]
+http://server:port/adc/sdk/material_upload
+
+[page_idx=36]
+[page_refs=36-8]
+应用参数说明：
+
+[page_idx=37]
+[page_refs=37-0]
+调用参考：</data>
+      <data key="d3">chunk-7ede123f6a0311ec8cbe7c3f</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-263">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=37]
+[page_refs=37-2]
+[page_idx=37]
+[page_refs=37-2]
+正确调用后的返回示例： { "result": "success", "retCode": 0,</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="320-重启设备-265">
+      <data key="d0">3.20 重启设备</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=38]
+[page_refs=38-1,38-2,38-3]
+[page_idx=38]
+[page_refs=38-1]
+http://server:port/adc/sdk/dev_reboot_dev
+
+[page_idx=38]
+[page_refs=38-2]
+应用参数说明：
+
+[page_idx=38]
+[page_refs=38-3]
+重启设备属于敏感操作，因此服务器不重发指令，在线的设备才能控制成功，</data>
+      <data key="d3">chunk-49e2604ad057ef644b603645</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-270">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=38]
+[page_refs=38-5,38-6,38-7]
+[page_idx=38]
+[page_refs=38-5]
+正确调用后的返回示例：
+
+[page_idx=38]
+[page_refs=38-6]
+{ "result": "success",   
+"retCode": 0, “count”：1   
+}
+
+[page_idx=38]
+[page_refs=38-7]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="321-设备改名-275">
+      <data key="d0">3.21 设备改名</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=38]
+[page_refs=38-9,38-10]
+[page_idx=38]
+[page_refs=38-9]
+http://server:port/adc/sdk/dev_change_dev_name
+
+[page_idx=38]
+[page_refs=38-10]
+应用参数说明：</data>
+      <data key="d3">chunk-5338f9d47ec75d29e9b1d476</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-280">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=39]
+[page_refs=39-1,39-2]
+[page_idx=39]
+[page_refs=39-1]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retCode": 0, “count”：1   
+}
+
+[page_idx=39]
+[page_refs=39-2]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="322-设备设置-logo-284">
+      <data key="d0">3.22 设备设置 LOGO</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=39,40]
+[page_refs=39-4,39-5,39-6,40-0,40-1]
+[page_idx=39]
+[page_refs=39-4]
+http://server:port/adc/sdk/dev_set_devparam
+
+[page_idx=39]
+[page_refs=39-5]
+本接口需前端设备 APK版本不低于 470应用参数说明：
+
+[page_idx=39]
+[page_refs=39-6]
+调用示例
+
+[page_idx=40]
+[page_refs=40-0]
+var cMarks $=$ “aa:bb:cc:dd:ee:ff,a1:b1:c1:d1:e1:f1”;var paramType $= ~ 5$ ;//设备 logovar params $= \{ \}$ ;params.display $= ~ 1$ ; $/ / 1$ ：启用 logo；0：取消 logoparams.positon $= \ 3$ ; // 1:左上角、2：右上角、3：左下角、4：右下角params.logour $\mathbf { \nabla \cdot l } ~ = ~ \mathbf { \nabla ^ { \prime \prime } } \mathbf { \nabla ^ { \prime \prime } }$ ; $/ /$ display $\scriptstyle \mathtt { = } = 1$ 时候不能为空，图片的 url地址//关于 logo 宽高，由于前端设备分辨率可能不同，因此采用比例来界定params.width $\it { \Omega } = \mathrm { { \Omega } ^ { \prime \prime } } 1 . \mathrm { { 0 } ^ { \prime \prime } }$ ; // logo 的宽度（范围 $0 ^ { \sim } 1$ ）params.height $\it { \Omega } = \mathrm { { \Omega } ^ { \prime \prime } } 0 . \mathrm { { 2 } ^ { \prime \prime } }$ ; $/ /$ logo 的高度（范围 $0 ^ { \sim } 1$ ）var str_params $=$ JSON.stringify(params);
+
+[page_idx=40]
+[page_refs=40-1]
+.ajax({ type: "POST", url: 'sdk/dev_set_devparam', data: {access_token:access_token,timestamp:timestamp,sign:sign, cMarks:cMarks, paramType:paramType,params:str_params}, dataType:'json', cache: false, success: function(data){ if("success" $= =$ data.result){ }else { } } }); //end ajax</data>
+      <data key="d3">chunk-46b55e709f0ce52ee69fea4a</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-292">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=40]
+[page_refs=40-3,40-4]
+[page_idx=40]
+[page_refs=40-3]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retCode": 0   
+}
+
+[page_idx=40]
+[page_refs=40-4]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="323-新建编辑设备分组-297">
+      <data key="d0">3.23 新建/编辑设备分组</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=41]
+[page_refs=41-1]
+[page_idx=41]
+[page_refs=41-1]
+http://server:port/adc/sdk/edit_group</data>
+      <data key="d3">chunk-c00807d8218997c0193d4c25</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-300">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=41]
+[page_refs=41-3,41-4,41-5]
+[page_idx=41]
+[page_refs=41-3]
+正确调用后的返回示例：
+
+[page_idx=41]
+[page_refs=41-4]
+{ "result": "success", "retInfo": "OK", "retCode": 0   
+}   
+组名称已存在调用后的返回示例：   
+{ "result": "failed", "retInfo": "组名已存在", "retCode": 40007   
+}
+
+[page_idx=41]
+[page_refs=41-5]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="324-查询设备分组数量-305">
+      <data key="d0">3.24 查询设备分组数量</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=42]
+[page_refs=42-1]
+[page_idx=42]
+[page_refs=42-1]
+http://server:port/adc/sdk/get_group_count</data>
+      <data key="d3">chunk-7fbfafaa209ea79e370c63f6</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-308">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=42]
+[page_refs=42-3,42-4]
+[page_idx=42]
+[page_refs=42-3]
+正确调用后的返回示例：   
+{ "result": "success" "count": 105, "retInfo": "OK", "retCode": 0   
+1
+
+[page_idx=42]
+[page_refs=42-4]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="325-查询设备分组列表信息-312">
+      <data key="d0">3.25 查询设备分组列表信息</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=42]
+[page_refs=42-6,42-7]
+[page_idx=42]
+[page_refs=42-6]
+http://server:port/adc/sdk/get_group_list
+
+[page_idx=42]
+[page_refs=42-7]
+应用参数说明：</data>
+      <data key="d3">chunk-a904303a77d97718eebd349f</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-316">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=43]
+[page_refs=43-1,43-2,43-3]
+[page_idx=43]
+[page_refs=43-1]
+正确调用后的返回示例：
+
+[page_idx=43]
+[page_refs=43-2]
+{ "result": "success", "count": 105, "retInfo": "OK", "list": [ { "gName": "住宅測試機", "gType": 1, "count": 6, "id": "1571986336140811890523@000001" }   
+]   
+}
+
+[page_idx=43]
+[page_refs=43-3]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="326-查询单个设备分组信息-321">
+      <data key="d0">3.26 查询单个设备分组信息</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=44]
+[page_refs=44-1]
+[page_idx=44]
+[page_refs=44-1]
+http://server:port/adc/sdk/get_group_item_info</data>
+      <data key="d3">chunk-d1a5ea762c465e077efa5d05</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-324">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=44]
+[page_refs=44-3,44-4,44-5]
+[page_idx=44]
+[page_refs=44-3]
+正确调用后的返回示例：
+
+[page_idx=44]
+[page_refs=44-4]
+{   
+"result": "success", "retInfo": "OK", "retCode": 0, "info": { "gType": 1, "gName": "住宅", "count": 6, "id": "1571986336140811890523@000001" 1   
+}
+
+[page_idx=44]
+[page_refs=44-5]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="327-删除设备分组信息-330">
+      <data key="d0">3.27 删除设备分组信息</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=45]
+[page_refs=45-1]
+[page_idx=45]
+[page_refs=45-1]
+http://server:port/adc/sdk/group_item_del</data>
+      <data key="d3">chunk-0eebe1e77cdd37571f63339a</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-333">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=45]
+[page_refs=45-3,45-4]
+[page_idx=45]
+[page_refs=45-3]
+正确调用后的返回示例：
+
+[page_idx=45]
+[page_refs=45-4]
+{   
+"result": "success", "retInfo": "OK", "retCode": 0   
+}</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="328-查询设备分组的设备数量-336">
+      <data key="d0">3.28 查询设备分组的设备数量</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=45]
+[page_refs=45-6]
+[page_idx=45]
+[page_refs=45-6]
+http://server:port/adc/sdk/get_dev_group_devs_count</data>
+      <data key="d3">chunk-5d377e04815cf6421b4dbc98</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-340">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=46]
+[page_refs=46-1,46-2]
+[page_idx=46]
+[page_refs=46-1]
+正确调用后的返回示例：   
+{ "result": "success" "count": 2, "retInfo": "OK", "retCode": 0   
+1
+
+[page_idx=46]
+[page_refs=46-2]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="329-查询设备分组的设备-cmarks-344">
+      <data key="d0">3.29 查询设备分组的设备 cMarks</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=46]
+[page_refs=46-4]
+[page_idx=46]
+[page_refs=46-4]
+http://server:port/adc/sdk/get_dev_group_devs</data>
+      <data key="d3">chunk-c0124ef7af43cd9785adc3c9</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-347">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=47]
+[page_refs=47-1,47-2,47-3]
+[page_idx=47]
+[page_refs=47-1]
+正确调用后的返回示例：
+
+[page_idx=47]
+[page_refs=47-2]
+"result": "success", "count": 2, "cMarks": "94:E0:D6:EF:EB:21,44:EF:BF:0E:86:8B", "retInfo": "OK", "retCode": 0
+
+[page_idx=47]
+[page_refs=47-3]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="330-添加设备到分组从分组移除设备-352">
+      <data key="d0">3.30 添加设备到分组/从分组移除设备</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=47]
+[page_refs=47-5]
+[page_idx=47]
+[page_refs=47-5]
+http://server:port/adc/sdk/set_devs_group</data>
+      <data key="d3">chunk-332260ca51f3a33c2ae39567</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-355">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=48]
+[page_refs=48-1,48-2,48-3]
+[page_idx=48]
+[page_refs=48-1]
+正确调用后的返回示例：
+
+[page_idx=48]
+[page_refs=48-2]
+{ "result": "success", "total": 2, "retInfo": "OK", "retCode": 0   
+}
+
+[page_idx=48]
+[page_refs=48-3]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="331-查询跑马灯数量-360">
+      <data key="d0">3.31 查询跑马灯数量</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=48]
+[page_refs=48-5]
+[page_idx=48]
+[page_refs=48-5]
+http://server:port/adc/sdk/get_marque_count</data>
+      <data key="d3">chunk-4bfdc58e28a84d11f81c8bc8</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-363">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=48,49]
+[page_refs=48-7,48-8,49-0,49-1]
+[page_idx=48]
+[page_refs=48-7]
+正确调用后的返回示例： { "result": "success"
+
+[page_idx=48]
+[page_refs=48-8]
+$\circledcirc$ MTSTAR
+
+[page_idx=49]
+[page_refs=49-0]
+"count": 3, "retInfo": "OK", "retCode": 0
+
+[page_idx=49]
+[page_refs=49-1]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="332-查询跑马灯列表信息-369">
+      <data key="d0">3.32 查询跑马灯列表信息</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=49]
+[page_refs=49-3,49-4]
+[page_idx=49]
+[page_refs=49-3]
+http://server:port/adc/sdk/get_marque_list
+
+[page_idx=49]
+[page_refs=49-4]
+应用参数说明：</data>
+      <data key="d3">chunk-83438a39c102b519db566f85</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-373">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=49,50]
+[page_refs=49-6,50-0,50-1]
+[page_idx=49]
+[page_refs=49-6]
+正确调用后的返回示例： {   
+"result": "success", "count": 1, "retInfo": "OK", "list": [ { "sContent": " testg1",
+
+[page_idx=50]
+[page_refs=50-0]
+"rowNo": 1, "fontType": 0, "bgColor": 3, "startTime": "2020-04-08", "id": "3179641678@000001", "endTime": "2030-04-06", "title": "test", "fontColor": 4 } ] }
+
+[page_idx=50]
+[page_refs=50-1]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="333-查询单个跑马灯信息-378">
+      <data key="d0">3.33 查询单个跑马灯信息</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=50]
+[page_refs=50-3]
+[page_idx=50]
+[page_refs=50-3]
+http://server:port/adc/sdk/get_marque_info</data>
+      <data key="d3">chunk-1da297dcf2c01a355216c245</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-382">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=51]
+[page_refs=51-1,51-2,51-3]
+[page_idx=51]
+[page_refs=51-1]
+正确调用后的返回示例：
+
+[page_idx=51]
+[page_refs=51-2]
+"result": "success",   
+"retInfo": "OK",   
+"itemInfo": { "sContent": " testg1", "fontType": 0, "bgColor": 3, "startTime": "2020-04-08", "id": "3179641678@000001", "endTime": "2030-04-06", "title": "test", "fontColor": 4   
+},   
+"retCode": 0
+
+[page_idx=51]
+[page_refs=51-3]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="334-新增修改跑马灯-387">
+      <data key="d0">3.34 新增/修改跑马灯</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=52]
+[page_refs=52-1]
+[page_idx=52]
+[page_refs=52-1]
+http://server:port/adc/sdk/edit_marque</data>
+      <data key="d3">chunk-58359e90d27b1e30bca7d128</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-390">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=52,53]
+[page_refs=52-3,53-0]
+[page_idx=52]
+[page_refs=52-3]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retCode": 0,   
+"id":"kdskfksfsdkfs"   
+}
+
+[page_idx=53]
+[page_refs=53-0]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="335-删除跑马灯-394">
+      <data key="d0">3.35 删除跑马灯</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=53]
+[page_refs=53-2]
+[page_idx=53]
+[page_refs=53-2]
+http://server:port/adc/sdk/marque_del_items</data>
+      <data key="d3">chunk-36114f44dcec5faf7941e52b</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-397">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=53]
+[page_refs=53-4,53-5]
+[page_idx=53]
+[page_refs=53-4]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retCode": 0   
+}
+
+[page_idx=53]
+[page_refs=53-5]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="336-发布跑马灯-401">
+      <data key="d0">3.36 发布跑马灯</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=53]
+[page_refs=53-7]
+[page_idx=53]
+[page_refs=53-7]
+http://server:port/adc/sdk/marque_dist_item</data>
+      <data key="d3">chunk-9d80ecf762de23acc08e8f4e</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-404">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=54]
+[page_refs=54-1,54-2]
+[page_idx=54]
+[page_refs=54-1]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retCode": 0   
+}
+
+[page_idx=54]
+[page_refs=54-2]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="337-撤销跑马灯-408">
+      <data key="d0">3.37 撤销跑马灯</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=54]
+[page_refs=54-4]
+[page_idx=54]
+[page_refs=54-4]
+http://server:port/adc/sdk/marque_revoke_item</data>
+      <data key="d3">chunk-b0a504b62dee290e78cac50f</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-411">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=55]
+[page_refs=55-1,55-2]
+[page_idx=55]
+[page_refs=55-1]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retCode": 0   
+}
+
+[page_idx=55]
+[page_refs=55-2]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="338-休眠唤醒-415">
+      <data key="d0">3.38 休眠、唤醒</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=55]
+[page_refs=55-4,55-5,55-6,55-7]
+[page_idx=55]
+[page_refs=55-4]
+http://server:port/adc/sdk/sendClientParams
+
+[page_idx=55]
+[page_refs=55-5]
+此接口属于临时起意的调用，设备不在线或者其他原因未接收到，就忽略；前端设备重启或其他原因重置，也不保留前一次的休眠唤醒状态；如下设置休眠唤醒日程，请看后面 3.39
+
+[page_idx=55]
+[page_refs=55-6]
+注： 休眠唤醒与前端设备屏幕接口有关系，本接口只在设备在线时生效，如要设置休眠唤醒计划，请参照 3.39
+
+[page_idx=55]
+[page_refs=55-7]
+应用参数说明：</data>
+      <data key="d3">chunk-64ea53647c07493b21a59a2b</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="调用参数-421">
+      <data key="d0">调用参数</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=55,56]
+[page_refs=55-9,55-10,56-0,56-1]
+[page_idx=55]
+[page_refs=55-9]
+var sCmd $=$ {
+
+[page_idx=55]
+[page_refs=55-10]
+paramType:17, onoff:1,//1:立即唤醒；0：立即休眠 subcmd:'ctrl_lcd_onoff_ontime
+
+[page_idx=56]
+[page_refs=56-0]
+}
+
+[page_idx=56]
+[page_refs=56-1]
+var params $=$ JSON.stringify(sCmd);</data>
+      <data key="d3">chunk-14e2999b5daadd4f88b8a1e1</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-426">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=56]
+[page_refs=56-3,56-4]
+[page_idx=56]
+[page_refs=56-3]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retCode": 0   
+}
+
+[page_idx=56]
+[page_refs=56-4]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="339-休眠唤醒计划-430">
+      <data key="d0">3.39 休眠、唤醒计划</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=56]
+[page_refs=56-6]
+[page_idx=56]
+[page_refs=56-6]
+http://server:port/adc/sdk/sendOnOffSet</data>
+      <data key="d3">chunk-e32e5423331922669080fea1</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="调用参数-433">
+      <data key="d0">调用参数</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=56,57]
+[page_refs=56-8,56-9,57-0,57-1,57-2]
+[page_idx=56]
+[page_refs=56-8]
+//休眠唤醒日程计划
+
+[page_idx=56]
+[page_refs=56-9]
+其含义如下：
+
+[page_idx=57]
+[page_refs=57-0]
+int型，是有一个周期7天的16进制值转换而来的数值，比如此处的16842753对应的16进制数为0x1010001，其表示为周一、周五、周日12:00时分开始休眠
+
+[page_idx=57]
+[page_refs=57-1]
+整个表示周一、周五、周日的12：00休眠，周一、周五、周日的14:00唤醒，其他时间（周二、周三、周四、周六）无动作
+
+[page_idx=57]
+[page_refs=57-2]
+//取消休眠唤醒很简单，直接如下var params $=$ "";</data>
+      <data key="d3">chunk-14e2999b5daadd4f88b8a1e1</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-440">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=57]
+[page_refs=57-4,57-5]
+[page_idx=57]
+[page_refs=57-4]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retCode": 0   
+}
+
+[page_idx=57]
+[page_refs=57-5]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="340-浏览器浏览正在播放内容-444">
+      <data key="d0">3.40 浏览器浏览正在播放内容</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=58]
+[page_refs=58-1]
+[page_idx=58]
+[page_refs=58-1]
+http://server:port/adc/sdk/dev_view_playing注意：此接口请用 google 浏览器浏览，前端设备稳定在线播放方有效</data>
+      <data key="d3">chunk-cf33811845b5c5565a2f87c0</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-447">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=58]
+[page_refs=58-3]
+[page_idx=58]
+[page_refs=58-3]
+前端设备稳定在线则显示正在播的内容</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="341-在线删除单设备发布任务广告-449">
+      <data key="d0">3.41 在线删除单设备发布任务（广告）</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=58]
+[page_refs=58-5,58-6]
+[page_idx=58]
+[page_refs=58-5]
+http://server:port/adc/sdk/advert_revoke_task
+
+[page_idx=58]
+[page_refs=58-6]
+注意：此接口按发布任务删除（比如高级组发布多个广告视作一个任务）；本接口异步，只有前端设备稳定在线才有效（不重发补发，返回retCode $\scriptstyle 1 = = 0$ 仅仅代表本次控制成功提交，不代表前端设备已删除该任务）； 此接口较复杂，需配合 3.14 使用，后续尚需 3.42配合查询应用参数说明：</data>
+      <data key="d3">chunk-3419af0ac8b3c2f48db7f28b</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-453">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=58]
+[page_refs=58-8]
+[page_idx=58]
+[page_refs=58-8]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="342-查询删除单设备发布任务结果-456">
+      <data key="d0">3.42 查询删除单设备发布任务结果</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=59]
+[page_refs=59-1,59-2,59-3]
+[page_idx=59]
+[page_refs=59-1]
+http://server:port/adc/sdk/query_remove_advert_task_status
+
+[page_idx=59]
+[page_refs=59-2]
+注意：此接口配合 3.41使用；建议每隔 5 秒查询一次，20 秒（4 次）无返回成功状态则认为失败（失败一般情况是不在线或网络不稳定所致）
+
+[page_idx=59]
+[page_refs=59-3]
+应用参数说明：</data>
+      <data key="d3">chunk-da2845b10472f3d88d4915b4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-461">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=59]
+[page_refs=59-5]
+[page_idx=59]
+[page_refs=59-5]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="343-播放暂停上一个下一个-464">
+      <data key="d0">3.43 播放、暂停、上一个、下一个</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=59,60]
+[page_refs=59-7,59-8,60-0,60-1,60-2]
+[page_idx=59]
+[page_refs=59-7]
+http://server:port/adc/sdk/sendClientParams
+
+[page_idx=59]
+[page_refs=59-8]
+此接口属于临时起意的调用，设备不在线或者其他原因未接收到，就忽略；前端设备重启或其他原因重置，也不保留前一次的状态；
+
+[page_idx=60]
+[page_refs=60-0]
+调用参数
+
+[page_idx=60]
+[page_refs=60-1]
+var sCmd $=$ {paramType:27,subcmd:'playaction',action:3 //1、上一个；2：下一个3:暂停播放；4：继续播放}
+
+[page_idx=60]
+[page_refs=60-2]
+var params $=$ JSON.stringify(sCmd);</data>
+      <data key="d3">chunk-a410e1d8ca539db44987f4ee</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-472">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=60]
+[page_refs=60-4,60-5]
+[page_idx=60]
+[page_refs=60-4]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retCode": 0   
+}
+
+[page_idx=60]
+[page_refs=60-5]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="344-纸巾机二维码隐藏-476">
+      <data key="d0">3.44 纸巾机二维码隐藏</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=61]
+[page_refs=61-1,61-2,61-3,61-4,61-5]
+[page_idx=61]
+[page_refs=61-1]
+http://server:port/adc/sdk/sendClientParams
+
+[page_idx=61]
+[page_refs=61-2]
+此接口属于特殊设备类型专属（纸巾机）功能，其他类型设备勿尝试；此接口调用成功一次即可， 平台会保留状态并自动在线重发
+
+[page_idx=61]
+[page_refs=61-3]
+调用参数(注意， $\mathrm { X }$ 是一个负值，屏幕外）
+
+[page_idx=61]
+[page_refs=61-4]
+var sCmd $=$ {paramType:18, subcmd:"ctrl_machine_qrcode", display:0, position:0, x:"-0.5", y:"0.5"}
+
+[page_idx=61]
+[page_refs=61-5]
+var params $=$ JSON.stringify(sCmd);</data>
+      <data key="d3">chunk-a907820b740a98160674f9fa</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-483">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=61]
+[page_refs=61-7,61-8]
+[page_idx=61]
+[page_refs=61-7]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retCode": 0   
+}
+
+[page_idx=61]
+[page_refs=61-8]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="345获取设备列表-487">
+      <data key="d0">3.45获取设备列表</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=62]
+[page_refs=62-1,62-2]
+[page_idx=62]
+[page_refs=62-1]
+接口：http://server:port/adc/sdk/dev_get_devs_itemlist
+
+[page_idx=62]
+[page_refs=62-2]
+本接口某种程度上可替代 3.4 和 3.5应用参数说明：</data>
+      <data key="d3">chunk-e65debefdd6bfc32f96393ef</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-491">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=62,63]
+[page_refs=62-4,63-0,63-1]
+[page_idx=62]
+[page_refs=62-4]
+正确调用后的返回示例：
+
+[page_idx=63]
+[page_refs=63-0]
+address：“广东省深圳市光明区华夏二路149号靠近富森大厦  
+sn:MTX0052695"  
+cMark:668edf959ee77e73
+
+[page_idx=63]
+[page_refs=63-1]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="346获取广告场景参数-496">
+      <data key="d0">3.46获取广告场景参数</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=64]
+[page_refs=64-1,64-2]
+[page_idx=64]
+[page_refs=64-1]
+接口：http://server:port/adc/sdk/advert_get_item_scene
+
+[page_idx=64]
+[page_refs=64-2]
+本接口的后续处理较复杂，非必要不建议用户尝试应用参数说明：</data>
+      <data key="d3">chunk-cfcabdeae0acd68b78a11f9f</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-500">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=64]
+[page_refs=64-4]
+[page_idx=64]
+[page_refs=64-4]
+正确调用后的节目场景相关数据</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="347-设置设备音量-503">
+      <data key="d0">3.47 设置设备音量</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=64,65]
+[page_refs=64-6,64-7,65-0]
+[page_idx=64]
+[page_refs=64-6]
+http://server:port/adc/sdk/sendClientParams
+
+[page_idx=64]
+[page_refs=64-7]
+此接口调用成功一次即可， 平台会保留状态并自动在线重发
+
+[page_idx=65]
+[page_refs=65-0]
+var params $=$ "50"; // 数值需是一个整形的字符串值</data>
+      <data key="d3">chunk-44c2d9002774c4bd792e3b21</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-508">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=65]
+[page_refs=65-2,65-3]
+[page_idx=65]
+[page_refs=65-2]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retCode": 0   
+}
+
+[page_idx=65]
+[page_refs=65-3]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="348-获取设备音量-512">
+      <data key="d0">3.48 获取设备音量</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=65,66]
+[page_refs=65-5,65-6,66-0]
+[page_idx=65]
+[page_refs=65-5]
+http://server:port/adc/sdk/dev_get_current_volume
+
+[page_idx=65]
+[page_refs=65-6]
+应用参数说明：
+
+[page_idx=66]
+[page_refs=66-0]
+var params $=$ "50"; // 数值需是一个整形的字符串值</data>
+      <data key="d3">chunk-34e5affe6f6091f5d63b9c80</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-518">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=66]
+[page_refs=66-2,66-3,66-4]
+[page_idx=66]
+[page_refs=66-2]
+正确调用后的返回示例：
+
+[page_idx=66]
+[page_refs=66-3]
+{ "result": "success", "retInfo": "OK",   
+"retCode": 0,   
+"cfg_volume_param": 90, "dev_volume_param": 90   
+}
+
+[page_idx=66]
+[page_refs=66-4]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="349-获取单支广告时间段内播放总次数-523">
+      <data key="d0">3.49 获取单支广告时间段内播放总次数</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=66]
+[page_refs=66-6,66-7]
+[page_idx=66]
+[page_refs=66-6]
+http://server:port/adc/sdk/advert_query_item_play_count
+
+[page_idx=66]
+[page_refs=66-7]
+获取一段时间内某一广告在用户所有设备上的播放总数</data>
+      <data key="d3">chunk-76ca30ca8e9d1a8b224ae9df</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-528">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=67]
+[page_refs=67-1,67-2,67-3]
+[page_idx=67]
+[page_refs=67-1]
+正确调用后的返回示例：
+
+[page_idx=67]
+[page_refs=67-2]
+{ "result": "success", "retInfo": "OK",   
+"retCode": 0,   
+"totalplayCount": 9990   
+}
+
+[page_idx=67]
+[page_refs=67-3]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="350-获取单支广告时间段内播放的设备数-533">
+      <data key="d0">3.50 获取单支广告时间段内播放的设备数</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=67]
+[page_refs=67-5,67-6]
+[page_idx=67]
+[page_refs=67-5]
+http://server:port/adc/sdk/advert_query_item_play_devcount
+
+[page_idx=67]
+[page_refs=67-6]
+获取用户一段时间内播放指定广告的设备数量</data>
+      <data key="d3">chunk-98eb423f294c08b81d214605</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-537">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=67,68]
+[page_refs=67-8,67-9,68-0,68-1]
+[page_idx=67]
+[page_refs=67-8]
+正确调用后的返回示例：
+
+[page_idx=67]
+[page_refs=67-9]
+$\circledcirc$ MTSTAR
+
+[page_idx=68]
+[page_refs=68-0]
+{ "result": "success", "retInfo": "OK",   
+"retCode": 0,   
+"devCount": 10   
+"allplayCount": 9990   
+}
+
+[page_idx=68]
+[page_refs=68-1]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="351-获取单支广告时间段内播放的设备列表-543">
+      <data key="d0">3.51 获取单支广告时间段内播放的设备列表</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=68]
+[page_refs=68-3,68-4]
+[page_idx=68]
+[page_refs=68-3]
+http://server:port/adc/sdk/advert_query_item_play_devlist
+
+[page_idx=68]
+[page_refs=68-4]
+获取用户一段时间内播放指定广告的设备列表信息</data>
+      <data key="d3">chunk-3c77d54766b5439844b05ea3</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-547">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=68,69]
+[page_refs=68-6,68-7,69-0,69-1]
+[page_idx=68]
+[page_refs=68-6]
+正确调用后的返回示例：
+
+[page_idx=68]
+[page_refs=68-7]
+"result": "success", "retInfo": "OK",
+
+[page_idx=69]
+[page_refs=69-0]
+"retCode": 0,   
+"devs": [ {   
+"itemId": "1628671058328221760835@78@77@000001",   
+"rowNo": 1,   
+"areaId": "t17sn6@000001",   
+"areaName": "光电北路",   
+"cName": "未命名终端",   
+"cMark": "94:E0:D6:D9:14:3D",   
+"totalplayCount": 135,   
+"sn": "MTX0018943" },   
+{   
+"itemId": "1628671058328221760835@78@77@000001",   
+"rowNo": 2,   
+"areaId": "t17sn6@000001",   
+"areaName": "光电北路",   
+"cName": "未命名终端 $2 ^ { \prime \prime }$ ,   
+"cMark": "94:E0:D6:D9:14:3B",   
+"totalplayCount": 138,   
+"sn": "MTX0018945" } ]
+
+[page_idx=69]
+[page_refs=69-1]
+}参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="352-获取指定设备时间段内在播广告数量-553">
+      <data key="d0">3.52 获取指定设备时间段内在播广告数量</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=69]
+[page_refs=69-3,69-4]
+[page_idx=69]
+[page_refs=69-3]
+http://server:port/adc/sdk/advert_query_dev_play_itemcount
+
+[page_idx=69]
+[page_refs=69-4]
+获取某一设备一段时间内播播放的广告数（基于上传的统计结果）</data>
+      <data key="d3">chunk-8564f3e7395a98d75a3b9026</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-557">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=70]
+[page_refs=70-1]
+[page_idx=70]
+[page_refs=70-1]
+正确调用后的返回示例：   
+{   
+"result": "success",   
+"retInfo": "OK",   
+"allplayCount": 22982,   
+"retCode": 0,   
+"itemCount": 12   
+}   
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="353-获取设备时间段内播放的广告列表-560">
+      <data key="d0">3.53 获取设备时间段内播放的广告列表</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=70]
+[page_refs=70-3,70-4,70-5]
+[page_idx=70]
+[page_refs=70-3]
+http://server:port/adc/sdk/advert_query_dev_play_itemlist
+
+[page_idx=70]
+[page_refs=70-4]
+获取设备一段时间内播放的广告列表（基于上传的统计结果）
+
+[page_idx=70]
+[page_refs=70-5]
+应用参数说明：</data>
+      <data key="d3">chunk-288153721b06a14c1a8d64a8</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-566">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=71]
+[page_refs=71-1,71-2]
+[page_idx=71]
+[page_refs=71-1]
+正确调用后的返回示例：
+
+[page_idx=71]
+[page_refs=71-2]
+{   
+"result": "success",   
+"retInfo": $" \mathrm { O K } ^ { \prime \prime }$ ,   
+"itemlist": [ {   
+"itemId": "1624354403783583894868@78@77@000001",   
+"rowNo": 1,   
+"itemName": "红富士苹果 $0 9 ^ { \prime \prime }$ ,   
+"totalplayCount": 2316 }, {   
+"itemId": "1628670964635876303505@78@77@000001",   
+"rowNo": 2,   
+"itemName": "定时广告 $2 ^ { \prime \prime }$ ,   
+"totalplayCount": 87 } ],   
+"retCode": 0   
+}   
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="354-设备截图-570">
+      <data key="d0">3.54 设备截图</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=72]
+[page_refs=72-1,72-2]
+[page_idx=72]
+[page_refs=72-1]
+http://server:port/adc/sdk/dev_control_snapcapture注意：此接口设备在线方有效，不在线返回错误信息，异步接口，后续需 3.55配合
+
+[page_idx=72]
+[page_refs=72-2]
+应用参数说明：</data>
+      <data key="d3">chunk-4ad3ce3dcfe416bec96a4d18</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-574">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=72]
+[page_refs=72-4,72-5]
+[page_idx=72]
+[page_refs=72-4]
+正确调用后的返回示例： { "result": "success", "retInfo": "OK", "retCode": 0, "taskid": "112233456678898990" }
+
+[page_idx=72]
+[page_refs=72-5]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="355查询截图执行结果-578">
+      <data key="d0">3.55查询截图执行结果</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=72]
+[page_refs=72-7,72-8]
+[page_idx=72]
+[page_refs=72-7]
+http://server:port/adc/sdk/dev_query_snapcapture建议：建议 3.54 执行成功后每隔 5 秒调用一次此接口查询，特别注意 retCode及retInfo信息，
+
+[page_idx=72]
+[page_refs=72-8]
+应用参数说明：</data>
+      <data key="d3">chunk-a04135717b6a553b37fe4810</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-582">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=72,73]
+[page_refs=72-10,72-11,73-0,73-1]
+[page_idx=72]
+[page_refs=72-10]
+正确调用后的返回示例：
+
+[page_idx=72]
+[page_refs=72-11]
+{ "result": "success", "filePath": "http://192.168.9.215/adc/uf/m/112233456678898990_ut4lankch.png",
+
+[page_idx=73]
+[page_refs=73-0]
+"retInfo": "OK", "retCode": "0" }
+
+[page_idx=73]
+[page_refs=73-1]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="356通过浏览器浏览广告-588">
+      <data key="d0">3.56通过浏览器浏览广告</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=73]
+[page_refs=73-3,73-4]
+[page_idx=73]
+[page_refs=73-3]
+http://server:port/adc/sdk_advert_preview  
+提醒： 在 chrome浏览器中对有声音的资源自动播放有所限制，鉴于信发的广告有区域样式等元素相互作  
+用，此接口尚不能完美解决，给出 chrome相关资料供释疑
+
+[page_idx=73]
+[page_refs=73-4]
+应用参数说明：</data>
+      <data key="d3">chunk-8449658fd5e433763c29e77c</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-594">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=74]
+[page_refs=74-1]
+[page_idx=74]
+[page_refs=74-1]
+正确调用后的返回广告预览页面，如果不能自动播放，务必关注 mobileview含义</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="357定时开关机计划-596">
+      <data key="d0">3.57定时开关机计划</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=74]
+[page_refs=74-3,74-4]
+[page_idx=74]
+[page_refs=74-3]
+http://server:port/adc/sdk/sendOnOffSet
+
+[page_idx=74]
+[page_refs=74-4]
+提醒：开关机计划请慎用，一旦前端应用成功进入关机状态，则设备离线，不到既定时间需人工现场才能开机，请调用者注意风险</data>
+      <data key="d3">chunk-7b9abf90ddf4dc4869daf385</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="调用参数-600">
+      <data key="d0">调用参数</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=74,75]
+[page_refs=74-6,74-7,74-8,75-0,75-1,75-2]
+[page_idx=74]
+[page_refs=74-6]
+开关机日程计划
+
+[page_idx=74]
+[page_refs=74-7]
+var params $=$ 16842753_0_12:00^16842753_1_14:00
+
+[page_idx=74]
+[page_refs=74-8]
+其含义如下：
+
+[page_idx=75]
+[page_refs=75-0]
+int型，是由一个周期7天的16进制值转换而来的数值，比如此处的16842753对应的16进制数为0x1010001，其表示为周一、周五、周日12:00时分关机
+
+[page_idx=75]
+[page_refs=75-1]
+整个表示周一、周五、周日的12:00关机；周一、周五、周日的14:00开机，其他时间（周二、周三、周四、周六）无动作
+
+[page_idx=75]
+[page_refs=75-2]
+//取消开关机很简单，直接如下 var params $=$ "";</data>
+      <data key="d3">chunk-14e2999b5daadd4f88b8a1e1</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-608">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=75]
+[page_refs=75-4,75-5]
+[page_idx=75]
+[page_refs=75-4]
+正确调用后的返回示例：   
+{ "result": "success",   
+"retCode": 0   
+}
+
+[page_idx=75]
+[page_refs=75-5]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="358获取设备列表扩展-612">
+      <data key="d0">3.58获取设备列表（扩展）</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=75]
+[page_refs=75-7,75-8]
+[page_idx=75]
+[page_refs=75-7]
+接口：http://server:port/adc/sdk/dev_get_devs_itemlist_v2
+
+[page_idx=75]
+[page_refs=75-8]
+本接口某种程度上可替代 3.4 和 3.5应用参数说明：</data>
+      <data key="d3">chunk-ac17f8776ced5ae7b1c37072</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-616">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=76]
+[page_refs=76-1,76-2,76-3]
+[page_idx=76]
+[page_refs=76-1]
+正确调用后的返回示例：
+
+[page_idx=76]
+[page_refs=76-2]
+"result":"success",   
+"retlnfo":"OK",   
+"retCode":0,   
+"currentPage":1,   
+"showCount":10,   
+"pageCount": 842,   
+"count":10,   
+"dev_online":55,   
+"dev_total":8417,   
+"devs":[ "cName"："纸巾机真马达1”， "cMark":"MPM010101010101", "latitude":"22.75406", "online":0, "id":"15338034403266316044@000001", "cn":"MTVQnn1127"
+
+[page_idx=76]
+[page_refs=76-3]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="359获取设备异常信息-621">
+      <data key="d0">3.59获取设备异常信息</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=77]
+[page_refs=77-1]
+[page_idx=77]
+[page_refs=77-1]
+接口：http://server:port/adc/sdk/dev_get_dev_exceptionlist</data>
+      <data key="d3">chunk-8e02237dba361c93df524252</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-625">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=78]
+[page_refs=78-1,78-2,78-3]
+[page_idx=78]
+[page_refs=78-1]
+正确调用后的返回示例：
+
+[page_idx=78]
+[page_refs=78-2]
+{ "retCode":0 "result":"success", "retInfo":"OK", "itemList":[ { "rowNo":1, "eventDesc":"频繁掉线”， "cName":"未命名”， "eventTime":"2022-08-1217:02:02", "fault":0, "online": 0, "id":"1660295482433222861496@000001", "sn":"MTX0161269"   
+1
+
+[page_idx=78]
+[page_refs=78-3]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="360-查询当前账户人脸数据是否有变化-631">
+      <data key="d0">3.60 查询当前账户人脸数据是否有变化</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=79]
+[page_refs=79-1]
+[page_idx=79]
+[page_refs=79-1]
+接口：http://server:port/adc/sdk/face_visit_query_datachange</data>
+      <data key="d3">chunk-b16e8adb81f0dc1a8460ad21</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-634">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=79]
+[page_refs=79-3,79-4,79-5]
+[page_idx=79]
+[page_refs=79-3]
+正确调用后的返回示例：
+
+[page_idx=79]
+[page_refs=79-4]
+"retCode":0, "retlnfo": "OK", "datachange":0, "img_datachange":0,
+
+[page_idx=79]
+[page_refs=79-5]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="361-查询当前设备人脸数据有变化-640">
+      <data key="d0">3.61 查询当前设备人脸数据有变化</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=80]
+[page_refs=80-1]
+[page_idx=80]
+[page_refs=80-1]
+接口：http://server:port/adc/sdk/face_visit_client_query_datachange</data>
+      <data key="d3">chunk-a3cb42dfd1e88a3c72a7a8de</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-643">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=80]
+[page_refs=80-3,80-4,80-5]
+[page_idx=80]
+[page_refs=80-3]
+正确调用后的返回对应设备的最新状态示例：
+
+[page_idx=80]
+[page_refs=80-4]
+"retCode":0, "retlnfo":"OK", "datachange":0, "img_datachange":0,   
+}
+
+[page_idx=80]
+[page_refs=80-5]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="362获取当前人脸汇总数据-648">
+      <data key="d0">3.62获取当前人脸汇总数据</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=81]
+[page_refs=81-1]
+[page_idx=81]
+[page_refs=81-1]
+接口：http://server:port/adc/sdk/face_visit_flow_now_summary_data</data>
+      <data key="d3">chunk-e299e0cb7a62a89f446a454a</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-651">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=81]
+[page_refs=81-3,81-4]
+[page_idx=81]
+[page_refs=81-3]
+正确调用后的返回示例：
+
+[page_idx=81]
+[page_refs=81-4]
+"result":"success", "retlnfo": "OK", "retCode":0, "totalVisit_yestoday":0, "totalVisit_dedup_totday":0, "totalVisit_this_week":0, "totalVisit_lastweek":0, "compare_today":"∞", "now":"10:08:37", "compare_week":"∞"] "totalVisit_today":0 }</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="参数说明-654">
+      <data key="d0">参数说明：</data>
+      <data key="d1">section</data>
+      <data key="d2" />
+      <data key="d3">chunk-a902eddb6d600f97f8d60f13</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="363获取人脸访问高峰时段-656">
+      <data key="d0">3.63获取人脸访问高峰时段</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=82]
+[page_refs=82-2]
+[page_idx=82]
+[page_refs=82-2]
+接口：http://server:port/adc/sdk/face_visit_flow_peak_time_segment</data>
+      <data key="d3">chunk-3b345d9d87cc51713f1cc03f</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-659">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=82,83]
+[page_refs=82-4,83-0,83-1]
+[page_idx=82]
+[page_refs=82-4]
+正确调用后的返回示例：
+
+[page_idx=83]
+[page_refs=83-0]
+"retCode":0,   
+"retlnfo": "OK",   
+"total_count":164,   
+"top_total_count":122,   
+"top_total_other_count":42,   
+"itemList":[ "visitTime":15, "period_name":"15:00\~16:00" "period_name":"17:00\~18:00" "period_name":"16:00\~17:00" 1
+
+[page_idx=83]
+[page_refs=83-1]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="364获取人脸访问男女比例-664">
+      <data key="d0">3.64获取人脸访问男女比例</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=83]
+[page_refs=83-3,83-4]
+[page_idx=83]
+[page_refs=83-3]
+接口：http://server:port/adc/sdk/face_visit_flow_gender_rate
+
+[page_idx=83]
+[page_refs=83-4]
+应用参数说明：</data>
+      <data key="d3">chunk-d6090ce22638834a9d8c4113</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-669">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=84]
+[page_refs=84-1,84-2]
+[page_idx=84]
+[page_refs=84-1]
+正确调用后的返回示例：
+
+[page_idx=84]
+[page_refs=84-2]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="365-获取人脸性别年龄段数据-675">
+      <data key="d0">3.65 获取人脸性别年龄段数据</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=85]
+[page_refs=85-1]
+[page_idx=85]
+[page_refs=85-1]
+接口：http://server:port/adc/sdk/face_visit_flow_years_ranklist</data>
+      <data key="d3">chunk-16654f83a07c5a8c0d994a70</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-678">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=85,86]
+[page_refs=85-3,86-0,86-1]
+[page_idx=85]
+[page_refs=85-3]
+正确调用后的返回示例：
+
+[page_idx=86]
+[page_refs=86-0]
+"result":"success", "retInfo": "OK", "retCode": 0, "itemList":[ "age_range":1, "percent":"0.61" { "age_range":2, "count":21, "percent":"12.80" { "age_range":3, "count":110, "percent": "67.07"
+
+[page_idx=86]
+[page_refs=86-1]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="366-获取最近的人脸图像数据-683">
+      <data key="d0">3.66 获取最近的人脸图像数据</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=87]
+[page_refs=87-1]
+[page_idx=87]
+[page_refs=87-1]
+接口：http://server:port/adc/sdk/face_visit_flow_last_faceimg</data>
+      <data key="d3">chunk-40c270cafd29c861bea79730</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-686">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=87]
+[page_refs=87-3,87-4,87-5]
+[page_idx=87]
+[page_refs=87-3]
+正确调用后的返回示例：
+
+[page_idx=87]
+[page_refs=87-4]
+"result":"success",   
+"last_ct":1645581917789,   
+"retCode":0,   
+"itemList":[ "ct":1645581917789, "watchTime":"2022-02-2310:01:20”, "facePath":"http://16wi692823.imwork.net:9081/adc/uf/f/20220223/20220223100517693r5hho7q91.jpg" "watchTime":"2022-02-23 09:59:21", facePath:p:/mef
+
+[page_idx=87]
+[page_refs=87-5]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="367-点播播放-692">
+      <data key="d0">3.67 点播播放</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=88]
+[page_refs=88-1,88-2,88-3]
+[page_idx=88]
+[page_refs=88-1]
+接口：http://server:port/adc/sdk/vod_play应用参数说明：
+
+[page_idx=88]
+[page_refs=88-2]
+调用说明:
+
+[page_idx=88]
+[page_refs=88-3]
+此接口要保证广告节目已经发布到前端设备，点播才有效，节目以点播方式发布到前端后，会一直存储在前端设备（除非人为删除或撤销），平时也不纳入正常播放日程只处于静默状态，只是在点播指令到达后会播放指定次数</data>
+      <data key="d3">chunk-d36eeab5a73eefcb8da625e5</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-697">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=88]
+[page_refs=88-5,88-6]
+[page_idx=88]
+[page_refs=88-5]
+正确调用后的返回示例：   
+{ "retCode":0,"result":"success" }   
+错误返回示例 { "retCode":40004,"result":"failed", "retInfo":"设备不在线" }
+
+[page_idx=88]
+[page_refs=88-6]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="369-广告更名-701">
+      <data key="d0">3.69 广告更名</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=89]
+[page_refs=89-1]
+[page_idx=89]
+[page_refs=89-1]
+http://server:port/adc/sdk/advert_editname</data>
+      <data key="d3">chunk-fa5ca1823085c094c2b516df</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-704">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=89]
+[page_refs=89-3,89-4,89-5]
+[page_idx=89]
+[page_refs=89-3]
+正确调用后的返回示例：
+
+[page_idx=89]
+[page_refs=89-4]
+{ "result": "success", "retInfo": "success", "retCode": 0, }
+
+[page_idx=89]
+[page_refs=89-5]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="370-素材更名-709">
+      <data key="d0">3.70 素材更名</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=89]
+[page_refs=89-7]
+[page_idx=89]
+[page_refs=89-7]
+http://server:port/adc/sdk/material_editname</data>
+      <data key="d3">chunk-b8c7b7d5ea265bf61c0c9224</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-712">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=90]
+[page_refs=90-1,90-2,90-3]
+[page_idx=90]
+[page_refs=90-1]
+正确调用后的返回示例：
+
+[page_idx=90]
+[page_refs=90-2]
+{ "result": "success", "retInfo": "success", "retCode": 0, }
+
+[page_idx=90]
+[page_refs=90-3]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="371-获取设备参数-717">
+      <data key="d0">3.71 获取设备参数</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=90]
+[page_refs=90-5]
+[page_idx=90]
+[page_refs=90-5]
+http://server:port/adc/sdk/getClientParam应用参数说明：</data>
+      <data key="d3">chunk-41d72353d43dc13fba475d20</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="返回说明-720">
+      <data key="d0">返回说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=90]
+[page_refs=90-7,90-8,90-9]
+[page_idx=90]
+[page_refs=90-7]
+正确调用后的返回示例：
+
+[page_idx=90]
+[page_refs=90-8]
+{ "result": "success", "paramType": 1, "retInfo": "OK", "retCode": 0, "params": "16843025_0_20:30^1118481_1_08:55", "status": 2   
+}
+
+[page_idx=90]
+[page_refs=90-9]
+参数说明：</data>
+      <data key="d3">chunk-da5cd0d197050456055d5fc4</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="4错误码-pmb-8-原因说明-725">
+      <data key="d0">4、错误码 $\pmb { 8 }$ 原因说明</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=91]
+[page_refs=91-1]
+[page_idx=91]
+[page_refs=91-1]
+错误码 0 成功（无错误）  
+错误码 40000 未知错误  
+错误码 40001 access_token 或 cMark 或 userKey 参数不正确  
+错误码 40002 设备不存在（用户设备列表不存在此 cMark 设备）  
+错误码 40003 cMark 错误（用户设备列表不存在此设备 cMark）  
+错误码 40004 设备不在线  
+错误码 40005 设备未录入（无错误）  
+错误码 40006 发送控制命令失败  
+错误码 40008 设备忙（其他用户正在操作设备）  
+错误码 40010 设备未设置物品库存数量  
+错误码 40011 控制指令发送失败  
+错误码 40012 控制指令发送异常  
+错误码 40013 库存不足  
+错误码 40014 免费份额已用完  
+错误码 40015 免费机会已达上限  
+错误码 40016 吸粉已达上限  
+错误码 40017 用户免费机会已用完  
+错误码 40018 设备设置的公众号参数不正常  
+错误码 40019 设备未设置物品数量（购买模式下）  
+错误码 40020 系统异常  
+错误码 40021 参数不全  
+错误码 40025 出货失败  
+错误码 40026 等待结果  
+错误码 40027 缺货  
+错误码 40028 超时  
+错误码 40029 未知  
+错误码 40030 权限不足</data>
+      <data key="d3">chunk-d07d04f36365228d36afec5d</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="5附录-728">
+      <data key="d0">5、附录</data>
+      <data key="d1">section</data>
+      <data key="d2" />
+      <data key="d3">chunk-c4b6e9b3e92803544fbfa7da</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <node id="6结束-729">
+      <data key="d0">6、结束</data>
+      <data key="d1">section</data>
+      <data key="d2">[page_idx=92]
+[page_refs=92-2]
+[page_idx=92]
+[page_refs=92-2]
+感谢对满天星的关注！</data>
+      <data key="d3">chunk-b46d54df6c72534fa35d4e0d</data>
+      <data key="d4">markdown_path.md</data>
+      <data key="d5">1755741954</data>
+    </node>
+    <edge source="markdown_pathmd-root" target="2024-年-01-月-05-日-4">
+      <data key="d6">0.08</data>
+      <data key="d7">2024 年 01 月 05 日</data>
+      <data key="d8" />
+      <data key="d9">chunk-b21516b77ead7098b69e0d41</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="2024-年-01-月-05-日-4" target="目录-7">
+      <data key="d6">1.2</data>
+      <data key="d7">安全、保密&amp; access_token 、access_secret ..... ...... .... 5 设备登录、管理. ..... 6 应用接口.... .......................................................... .... 6 3.1 开发约定（必读！重要！勿忽略） ................................................... .... 6 3.2 获取 access_</data>
+      <data key="d8" />
+      <data key="d9">chunk-d11f7fce32dfc6a6b8f3fa0d</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="2024-年-01-月-05-日-4" target="前言-12">
+      <data key="d6">0.14</data>
+      <data key="d7">完整支持本文档全部接口需要信发平台版本不低于 3.88；</data>
+      <data key="d8" />
+      <data key="d9">chunk-60b62cd5f0e598d48c3ac913</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="markdown_pathmd-root" target="1-安全保密-access_token-access_secret-15">
+      <data key="d6">0.46</data>
+      <data key="d7">access_token 和 access_secret 关乎账户信息安全，一旦泄露，严重威胁网站安全，后果非常严重，文档拥有者及开发者有义务保障相关信息安全不被泄露，应做到如下几点：</data>
+      <data key="d8" />
+      <data key="d9">chunk-45bb1f7b46ce408b54f3fbfd</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="markdown_pathmd-root" target="2设备登录管理-19">
+      <data key="d6">0.075</data>
+      <data key="d7">请确保前端设备已成功连接服务器</data>
+      <data key="d8" />
+      <data key="d9">chunk-97950cb8786a17e4df0b755f</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="markdown_pathmd-root" target="3应用接口-21">
+      <data key="d6">0.03</data>
+      <data key="d7">3、应用接口</data>
+      <data key="d8" />
+      <data key="d9">chunk-5f77cccce43d31044e7005c5</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="31-开发约定必读重要勿忽略-22">
+      <data key="d6">0.63</data>
+      <data key="d7">3.1.1、安全第一！！！使用本文档所提及之 API 的用户，都有开发能力，有义务和责任通过技术手段保证 access_token 以及 access_secret 等不被泄露，不明文传输、不本地保存，自己部署服务器请用 https 协议以保障通讯安全</data>
+      <data key="d8" />
+      <data key="d9">chunk-2f54f68f1d950281019eb632</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="31-开发约定必读重要勿忽略-22" target="316参数大小写敏感-28">
+      <data key="d6">0.665</data>
+      <data key="d7">获取登录 code $- &gt;$ 登录得到 token 以及 secret $- &gt;$ 获取设备列表-&gt;上传素材-&gt;获取素材列表-&gt;新增广告 $^ { - &gt; }$ 获取广告列表-&gt;发布广告以上步骤中，新增广告需要用到素材信息；发布广告需要用到广告信息以及目标设备信息</data>
+      <data key="d8" />
+      <data key="d9">chunk-57b9eb7fe0390d5935357f1e</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="32-获取-access_token-以及-access_secret-31">
+      <data key="d6">0.18</data>
+      <data key="d7">3.2 获取 access_token 以及 access_secret</data>
+      <data key="d8" />
+      <data key="d9">chunk-07a2faebbe89aeda1bcb4b65</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="32-获取-access_token-以及-access_secret-31" target="321-获取登录-code-32">
+      <data key="d6">0.27</data>
+      <data key="d7">接口：http://server:port/adc/sdk/user_get_seccode 应用参数说明：</data>
+      <data key="d8" />
+      <data key="d9">chunk-205b60647b93c80818ae0491</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="32-获取-access_token-以及-access_secret-31" target="322-获取账户-token-38">
+      <data key="d6">0.24</data>
+      <data key="d7">接口：http://server:port/adc/sdk/user_login 应用参数说明：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f7fff9f7c1a76756ce2921d4</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-44">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="32-获取-access_token-以及-access_secret-31" target="323-换取新的-access_token-及-access_secret-48">
+      <data key="d6">0.28</data>
+      <data key="d7">接口：http://server:port/adc/sdk/user_refresh_token 应用参数说明：</data>
+      <data key="d8" />
+      <data key="d9">chunk-7dd77c7200a50b11ebb2a0b1</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="33-查询当前用户设备总数-62">
+      <data key="d6">0.23</data>
+      <data key="d7">接口：http://server:port/adc/sdk/dev_get_devcount</data>
+      <data key="d8" />
+      <data key="d9">chunk-02bca6263cf5f68ebe280000</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-66">
+      <data key="d6">0.39</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "count": 2, "retInfo": "OK", "retCode": 0 }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="34-批量获取设备标识-70">
+      <data key="d6">0.245</data>
+      <data key="d7">接口：http://server:port/adc/sdk/dev_get_devs_cmarks</data>
+      <data key="d8" />
+      <data key="d9">chunk-75191f58cb3920632239ea49</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-75">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="35-批量获取设备状态-80">
+      <data key="d6">0.235</data>
+      <data key="d7">接口：http://server:port/adc/sdk/dev_get_devs_info</data>
+      <data key="d8" />
+      <data key="d9">chunk-e972d7a23784acfb39694142</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="json-86">
+      <data key="d6">0.025</data>
+      <data key="d7">参数说明：</data>
+      <data key="d8" />
+      <data key="d9">chunk-9292b5a09777523d532dc0eb</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="36-查询单设备状态-90">
+      <data key="d6">0.235</data>
+      <data key="d7">接口：http://server:port/adc/sdk/dev_get_devstatus</data>
+      <data key="d8" />
+      <data key="d9">chunk-af20ce53d701976fdffc19bd</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-93">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="37-录入设备删除设备-99">
+      <data key="d6">0.23</data>
+      <data key="d7">接口：http://server:port/adc/sdk/dev_register_dev</data>
+      <data key="d8" />
+      <data key="d9">chunk-08185355e073e94df772a648</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-102">
+      <data key="d6">0.295</data>
+      <data key="d7">正确调用后的返回示例： {"result":"success","retInfo":"OK","retCode":0}</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="38-获取广告数量-106">
+      <data key="d6">0.255</data>
+      <data key="d7">接口： http://server:port/adc/sdk/advert_get_itemcount</data>
+      <data key="d8" />
+      <data key="d9">chunk-938f141b8e4c90bbbe55147d</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-109">
+      <data key="d6">0.45</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retInfo": "success", "retCode": 0, "itemCount": 1057 }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="39-获取广告列表-113">
+      <data key="d6">0.23</data>
+      <data key="d7">http://server:port/adc/sdk/advert_get_itemlist</data>
+      <data key="d8" />
+      <data key="d9">chunk-ec4fe8f9691ed34ec78e0531</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-117">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="310-新增编辑广告-123">
+      <data key="d6">0.25</data>
+      <data key="d7">http://server:port/adc/sdk/advert_edit_item应用参数说明：</data>
+      <data key="d8" />
+      <data key="d9">chunk-130f74fe86b14f0e6513788d</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="元素1-136">
+      <data key="d6">0.13</data>
+      <data key="d7">var element1 $= \ \{ \}$ ;</data>
+      <data key="d8" />
+      <data key="d9">chunk-c26decd9df79484b0ba6f30a</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="元素2-屏幕右部分-146">
+      <data key="d6">1.2</data>
+      <data key="d7">var element2 $= \ \{ \}$ ;element2.x $\begin{array} { r l } { \zeta } &amp; { { } = } \end{array}$ 960;element2 $\mathbf { \partial } \cdot \mathbf { y } = \mathbf { \partial } \theta$ ;element2.width $\qquad \mathtt { 9 6 6 }$ ;element2.height</data>
+      <data key="d8" />
+      <data key="d9">chunk-9556506ee35cd7067778b150</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-172">
+      <data key="d6">0.51</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retInfo": "success", "retCode": 0, "id": "1789861689@88@77@000001"</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="311-审核广告-177">
+      <data key="d6">0.225</data>
+      <data key="d7">http://server:port/adc/sdk/advert_audit_items</data>
+      <data key="d8" />
+      <data key="d9">chunk-1bfaf86ad49fb6dc358e3b31</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-180">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="312-删除广告-185">
+      <data key="d6">0.215</data>
+      <data key="d7">http://server:port/adc/sdk/advert_del_items</data>
+      <data key="d8" />
+      <data key="d9">chunk-fec45b882f3778b76d774582</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-188">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="313-发布广告计划-193">
+      <data key="d6">0.27</data>
+      <data key="d7">接口：http://server:port/adc/sdk/advert_dist_items应用参数说明：</data>
+      <data key="d8" />
+      <data key="d9">chunk-2575d7b8885a17bfe6b25660</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="调用js示例代码-197">
+      <data key="d6">1.2</data>
+      <data key="d7">function do_test_sdk_send_advert_items(){//用户tokenvar access_token $=$ "6547d408-cb99-11e8-bbc2-00163e046235";//用户secret，这里仅仅为了演示调用方法直接暴露了 ，很危险，开发人员请慎重，勿明文显示暴露var access_secret $=$ "a733613"; var acces_secret_md5 $=$ hex_md5(access_secret);</data>
+      <data key="d8" />
+      <data key="d9">chunk-93cc04aed21025402ee1ab25</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-207">
+      <data key="d6">0.36</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retInfo": "success", "retCode": 0, }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="314-获取单设备当前广告列表-211">
+      <data key="d6">0.245</data>
+      <data key="d7">http://server:port/adc/sdk/dev_get_dev_advertlist</data>
+      <data key="d8" />
+      <data key="d9">chunk-6cb9c212064adf95ef9ba8d8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-214">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="315-撤销广告-220">
+      <data key="d6">0.335</data>
+      <data key="d7">本接口需前端设备 APK 版本不低于 498http://server:port/adc/sdk/advert_revoke_item</data>
+      <data key="d8" />
+      <data key="d9">chunk-046c6cf40334f77f6ed05c05</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-225">
+      <data key="d6">0.245</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retCode": 0 }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="316-获取素材数量-229">
+      <data key="d6">0.26</data>
+      <data key="d7">接口：http://server:port/adc/sdk/material_get_itemcount</data>
+      <data key="d8" />
+      <data key="d9">chunk-dab75fdc44f4f7f4dd1fc8d6</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-233">
+      <data key="d6">0.52</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retInfo": "success", "retCode": 0, "itemCount": 4097, "itemType":4 }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="317-获取素材列表-237">
+      <data key="d6">0.24</data>
+      <data key="d7">http://server:port/adc/sdk/material_get_itemlist</data>
+      <data key="d8" />
+      <data key="d9">chunk-60949dc7d980be20e7c0b8b6</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-241">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="318-删除素材-248">
+      <data key="d6">0.225</data>
+      <data key="d7">http://server:port/adc/sdk/material_del_items</data>
+      <data key="d8" />
+      <data key="d9">chunk-e764393955e07f5e7e6c9585</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-251">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="319-上传素材-256">
+      <data key="d6">0.21</data>
+      <data key="d7">http://server:port/adc/sdk/material_upload</data>
+      <data key="d8" />
+      <data key="d9">chunk-6411b05cfa4c0892720f9b22</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-263">
+      <data key="d6">0.24</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retCode": 0,</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="320-重启设备-265">
+      <data key="d6">0.205</data>
+      <data key="d7">http://server:port/adc/sdk/dev_reboot_dev</data>
+      <data key="d8" />
+      <data key="d9">chunk-15e8f7421ab7dfaadf75c188</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-270">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="321-设备改名-275">
+      <data key="d6">0.23</data>
+      <data key="d7">http://server:port/adc/sdk/dev_change_dev_name</data>
+      <data key="d8" />
+      <data key="d9">chunk-9620904c76b6af739f38b201</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-280">
+      <data key="d6">0.3</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retCode": 0, “count”：1 }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="322-设备设置-logo-284">
+      <data key="d6">0.215</data>
+      <data key="d7">http://server:port/adc/sdk/dev_set_devparam</data>
+      <data key="d8" />
+      <data key="d9">chunk-726c7a1a1affdf0052b1b319</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-292">
+      <data key="d6">0.245</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retCode": 0 }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="323-新建编辑设备分组-297">
+      <data key="d6">0.185</data>
+      <data key="d7">http://server:port/adc/sdk/edit_group</data>
+      <data key="d8" />
+      <data key="d9">chunk-38dd14ad10ed5d6edb42899a</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-300">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="324-查询设备分组数量-305">
+      <data key="d6">0.21</data>
+      <data key="d7">http://server:port/adc/sdk/get_group_count</data>
+      <data key="d8" />
+      <data key="d9">chunk-afed5a24c0d6a498bffab040</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-308">
+      <data key="d6">0.395</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success" "count": 105, "retInfo": "OK", "retCode": 0 1</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="325-查询设备分组列表信息-312">
+      <data key="d6">0.205</data>
+      <data key="d7">http://server:port/adc/sdk/get_group_list</data>
+      <data key="d8" />
+      <data key="d9">chunk-0d903d09c1a3251d908dd2cc</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-316">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="326-查询单个设备分组信息-321">
+      <data key="d6">0.23</data>
+      <data key="d7">http://server:port/adc/sdk/get_group_item_info</data>
+      <data key="d8" />
+      <data key="d9">chunk-18dee769a0dd46a438278614</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-324">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="327-删除设备分组信息-330">
+      <data key="d6">0.205</data>
+      <data key="d7">http://server:port/adc/sdk/group_item_del</data>
+      <data key="d8" />
+      <data key="d9">chunk-5db67ea732807994532c2090</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-333">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="328-查询设备分组的设备数量-336">
+      <data key="d6">0.255</data>
+      <data key="d7">http://server:port/adc/sdk/get_dev_group_devs_count</data>
+      <data key="d8" />
+      <data key="d9">chunk-1a98510d7a15074091310e30</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-340">
+      <data key="d6">0.385</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success" "count": 2, "retInfo": "OK", "retCode": 0 1</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="329-查询设备分组的设备-cmarks-344">
+      <data key="d6">0.225</data>
+      <data key="d7">http://server:port/adc/sdk/get_dev_group_devs</data>
+      <data key="d8" />
+      <data key="d9">chunk-41eb66b774b0e4ea9b36c759</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-347">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="330-添加设备到分组从分组移除设备-352">
+      <data key="d6">0.205</data>
+      <data key="d7">http://server:port/adc/sdk/set_devs_group</data>
+      <data key="d8" />
+      <data key="d9">chunk-efb9c087a1d1a27f59289a7c</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-355">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="331-查询跑马灯数量-360">
+      <data key="d6">0.215</data>
+      <data key="d7">http://server:port/adc/sdk/get_marque_count</data>
+      <data key="d8" />
+      <data key="d9">chunk-0b07931a5641df89f0bf87e4</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-363">
+      <data key="d6">0.165</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success"</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="332-查询跑马灯列表信息-369">
+      <data key="d6">0.21</data>
+      <data key="d7">http://server:port/adc/sdk/get_marque_list</data>
+      <data key="d8" />
+      <data key="d9">chunk-e2c024168c711c78440b8dcd</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-373">
+      <data key="d6">0.49</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "count": 1, "retInfo": "OK", "list": [ { "sContent": " testg1",</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="333-查询单个跑马灯信息-378">
+      <data key="d6">0.21</data>
+      <data key="d7">http://server:port/adc/sdk/get_marque_info</data>
+      <data key="d8" />
+      <data key="d9">chunk-50548d31cba674cd4efcbf86</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-382">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="334-新增修改跑马灯-387">
+      <data key="d6">0.19</data>
+      <data key="d7">http://server:port/adc/sdk/edit_marque</data>
+      <data key="d8" />
+      <data key="d9">chunk-d0b5880955e7478d77d7acb2</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-390">
+      <data key="d6">0.355</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retCode": 0, "id":"kdskfksfsdkfs" }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="335-删除跑马灯-394">
+      <data key="d6">0.215</data>
+      <data key="d7">http://server:port/adc/sdk/marque_del_items</data>
+      <data key="d8" />
+      <data key="d9">chunk-a2ea55978f0984456123e620</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-397">
+      <data key="d6">0.245</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retCode": 0 }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="336-发布跑马灯-401">
+      <data key="d6">0.215</data>
+      <data key="d7">http://server:port/adc/sdk/marque_dist_item</data>
+      <data key="d8" />
+      <data key="d9">chunk-bb6da1b8c1ea5c2691234218</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-404">
+      <data key="d6">0.245</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retCode": 0 }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="337-撤销跑马灯-408">
+      <data key="d6">0.225</data>
+      <data key="d7">http://server:port/adc/sdk/marque_revoke_item</data>
+      <data key="d8" />
+      <data key="d9">chunk-ff77d9b12d6eed1c3e1cd7c8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-411">
+      <data key="d6">0.245</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retCode": 0 }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="338-休眠唤醒-415">
+      <data key="d6">0.215</data>
+      <data key="d7">http://server:port/adc/sdk/sendClientParams</data>
+      <data key="d8" />
+      <data key="d9">chunk-23b9055b10eb3df8d9dc0bcf</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="调用参数-421">
+      <data key="d6">0.07</data>
+      <data key="d7">var sCmd $=$ {</data>
+      <data key="d8" />
+      <data key="d9">chunk-b727d0a2fb2b472da375c0e4</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-426">
+      <data key="d6">0.245</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retCode": 0 }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="339-休眠唤醒计划-430">
+      <data key="d6">0.195</data>
+      <data key="d7">http://server:port/adc/sdk/sendOnOffSet</data>
+      <data key="d8" />
+      <data key="d9">chunk-ee52b38475488aaca905d1cd</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="调用参数-433">
+      <data key="d6">0.05</data>
+      <data key="d7">//休眠唤醒日程计划</data>
+      <data key="d8" />
+      <data key="d9">chunk-b727d0a2fb2b472da375c0e4</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-440">
+      <data key="d6">0.245</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retCode": 0 }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="340-浏览器浏览正在播放内容-444">
+      <data key="d6">0.39</data>
+      <data key="d7">http://server:port/adc/sdk/dev_view_playing注意：此接口请用 google 浏览器浏览，前端设备稳定在线播放方有效</data>
+      <data key="d8" />
+      <data key="d9">chunk-8be8968acd748b2597a9cbf9</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-447">
+      <data key="d6">0.085</data>
+      <data key="d7">前端设备稳定在线则显示正在播的内容</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="341-在线删除单设备发布任务广告-449">
+      <data key="d6">0.225</data>
+      <data key="d7">http://server:port/adc/sdk/advert_revoke_task</data>
+      <data key="d8" />
+      <data key="d9">chunk-8ba1f1dda9694370706173a4</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-453">
+      <data key="d6">0.025</data>
+      <data key="d7">参数说明：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="342-查询删除单设备发布任务结果-456">
+      <data key="d6">0.29</data>
+      <data key="d7">http://server:port/adc/sdk/query_remove_advert_task_status</data>
+      <data key="d8" />
+      <data key="d9">chunk-3bd6a84535588fe9956ab60d</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-461">
+      <data key="d6">0.025</data>
+      <data key="d7">参数说明：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="343-播放暂停上一个下一个-464">
+      <data key="d6">0.215</data>
+      <data key="d7">http://server:port/adc/sdk/sendClientParams</data>
+      <data key="d8" />
+      <data key="d9">chunk-8e97df436e793b87454708bf</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-472">
+      <data key="d6">0.245</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retCode": 0 }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="344-纸巾机二维码隐藏-476">
+      <data key="d6">0.215</data>
+      <data key="d7">http://server:port/adc/sdk/sendClientParams</data>
+      <data key="d8" />
+      <data key="d9">chunk-04894126a1d656790940e304</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-483">
+      <data key="d6">0.245</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retCode": 0 }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="345获取设备列表-487">
+      <data key="d6">0.255</data>
+      <data key="d7">接口：http://server:port/adc/sdk/dev_get_devs_itemlist</data>
+      <data key="d8" />
+      <data key="d9">chunk-0dadc91ad77aa8057bd02ca8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-491">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="346获取广告场景参数-496">
+      <data key="d6">0.255</data>
+      <data key="d7">接口：http://server:port/adc/sdk/advert_get_item_scene</data>
+      <data key="d8" />
+      <data key="d9">chunk-cbffa04710b9d78af450d650</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-500">
+      <data key="d6">0.07</data>
+      <data key="d7">正确调用后的节目场景相关数据</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="347-设置设备音量-503">
+      <data key="d6">0.215</data>
+      <data key="d7">http://server:port/adc/sdk/sendClientParams</data>
+      <data key="d8" />
+      <data key="d9">chunk-a9a9dfa2d6553b9fa01be566</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-508">
+      <data key="d6">0.245</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retCode": 0 }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="348-获取设备音量-512">
+      <data key="d6">0.245</data>
+      <data key="d7">http://server:port/adc/sdk/dev_get_current_volume</data>
+      <data key="d8" />
+      <data key="d9">chunk-0602ab9231dc85aa431f1b81</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-518">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="349-获取单支广告时间段内播放总次数-523">
+      <data key="d6">0.275</data>
+      <data key="d7">http://server:port/adc/sdk/advert_query_item_play_count</data>
+      <data key="d8" />
+      <data key="d9">chunk-a46cabf9a5b6d1e96139b687</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-528">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="350-获取单支广告时间段内播放的设备数-533">
+      <data key="d6">0.29</data>
+      <data key="d7">http://server:port/adc/sdk/advert_query_item_play_devcount</data>
+      <data key="d8" />
+      <data key="d9">chunk-af815ea437ca1a09d5af3845</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-537">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="351-获取单支广告时间段内播放的设备列表-543">
+      <data key="d6">0.285</data>
+      <data key="d7">http://server:port/adc/sdk/advert_query_item_play_devlist</data>
+      <data key="d8" />
+      <data key="d9">chunk-353ad143d100e2f8536bcbf8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-547">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="352-获取指定设备时间段内在播广告数量-553">
+      <data key="d6">0.29</data>
+      <data key="d7">http://server:port/adc/sdk/advert_query_dev_play_itemcount</data>
+      <data key="d8" />
+      <data key="d9">chunk-67d4f467fbfe4f2fec53aa7a</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-557">
+      <data key="d6">0.56</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retInfo": "OK", "allplayCount": 22982, "retCode": 0, "itemCount": 12 } 参数说明：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="353-获取设备时间段内播放的广告列表-560">
+      <data key="d6">0.285</data>
+      <data key="d7">http://server:port/adc/sdk/advert_query_dev_play_itemlist</data>
+      <data key="d8" />
+      <data key="d9">chunk-01be3a900e197ad5b2d68dd6</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-566">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="354-设备截图-570">
+      <data key="d6">0.445</data>
+      <data key="d7">http://server:port/adc/sdk/dev_control_snapcapture注意：此接口设备在线方有效，不在线返回错误信息，异步接口，后续需 3.55配合</data>
+      <data key="d8" />
+      <data key="d9">chunk-993429d891d6f8171b2bd8cc</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-574">
+      <data key="d6">0.49</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retInfo": "OK", "retCode": 0, "taskid": "112233456678898990" }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="355查询截图执行结果-578">
+      <data key="d6">0.515</data>
+      <data key="d7">http://server:port/adc/sdk/dev_query_snapcapture建议：建议 3.54 执行成功后每隔 5 秒调用一次此接口查询，特别注意 retCode及retInfo信息，</data>
+      <data key="d8" />
+      <data key="d9">chunk-597590c491f6483261a11ea7</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-582">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="356通过浏览器浏览广告-588">
+      <data key="d6">0.61</data>
+      <data key="d7">http://server:port/adc/sdk_advert_preview 提醒： 在 chrome浏览器中对有声音的资源自动播放有所限制，鉴于信发的广告有区域样式等元素相互作 用，此接口尚不能完美解决，给出 chrome相关资料供释疑</data>
+      <data key="d8" />
+      <data key="d9">chunk-1197280439409536b0bf9389</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-594">
+      <data key="d6">0.205</data>
+      <data key="d7">正确调用后的返回广告预览页面，如果不能自动播放，务必关注 mobileview含义</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="357定时开关机计划-596">
+      <data key="d6">0.195</data>
+      <data key="d7">http://server:port/adc/sdk/sendOnOffSet</data>
+      <data key="d8" />
+      <data key="d9">chunk-06864b47e397c3c8a81e906c</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="调用参数-600">
+      <data key="d6">0.035</data>
+      <data key="d7">开关机日程计划</data>
+      <data key="d8" />
+      <data key="d9">chunk-b727d0a2fb2b472da375c0e4</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-608">
+      <data key="d6">0.245</data>
+      <data key="d7">正确调用后的返回示例： { "result": "success", "retCode": 0 }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="358获取设备列表扩展-612">
+      <data key="d6">0.27</data>
+      <data key="d7">接口：http://server:port/adc/sdk/dev_get_devs_itemlist_v2</data>
+      <data key="d8" />
+      <data key="d9">chunk-26d547e7078ecbde9c3ebe3b</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-616">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="359获取设备异常信息-621">
+      <data key="d6">0.275</data>
+      <data key="d7">接口：http://server:port/adc/sdk/dev_get_dev_exceptionlist</data>
+      <data key="d8" />
+      <data key="d9">chunk-c7fe23ac8aece4c8cdbfaff4</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-625">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="360-查询当前账户人脸数据是否有变化-631">
+      <data key="d6">0.285</data>
+      <data key="d7">接口：http://server:port/adc/sdk/face_visit_query_datachange</data>
+      <data key="d8" />
+      <data key="d9">chunk-c97bd6584df846e29c621c85</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-634">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="361-查询当前设备人脸数据有变化-640">
+      <data key="d6">0.32</data>
+      <data key="d7">接口：http://server:port/adc/sdk/face_visit_client_query_datachange</data>
+      <data key="d8" />
+      <data key="d9">chunk-31b1ed9696f1980a24a211f5</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-643">
+      <data key="d6">0.1</data>
+      <data key="d7">正确调用后的返回对应设备的最新状态示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="362获取当前人脸汇总数据-648">
+      <data key="d6">0.31</data>
+      <data key="d7">接口：http://server:port/adc/sdk/face_visit_flow_now_summary_data</data>
+      <data key="d8" />
+      <data key="d9">chunk-f31229bfd853140820570629</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-651">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="参数说明-654">
+      <data key="d6">0.025</data>
+      <data key="d7">参数说明：</data>
+      <data key="d8" />
+      <data key="d9">chunk-fbf4ce26eaafee274d57ce20</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="363获取人脸访问高峰时段-656">
+      <data key="d6">0.315</data>
+      <data key="d7">接口：http://server:port/adc/sdk/face_visit_flow_peak_time_segment</data>
+      <data key="d8" />
+      <data key="d9">chunk-8cdcd0616f38dbd0da160a5c</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-659">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="364获取人脸访问男女比例-664">
+      <data key="d6">0.285</data>
+      <data key="d7">接口：http://server:port/adc/sdk/face_visit_flow_gender_rate</data>
+      <data key="d8" />
+      <data key="d9">chunk-3be00548d4c74ded20b78c23</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-669">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="365-获取人脸性别年龄段数据-675">
+      <data key="d6">0.3</data>
+      <data key="d7">接口：http://server:port/adc/sdk/face_visit_flow_years_ranklist</data>
+      <data key="d8" />
+      <data key="d9">chunk-82a3a3aa0bc69d93d15b26a3</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-678">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="366-获取最近的人脸图像数据-683">
+      <data key="d6">0.29</data>
+      <data key="d7">接口：http://server:port/adc/sdk/face_visit_flow_last_faceimg</data>
+      <data key="d8" />
+      <data key="d9">chunk-14a93012b2f6c020622c0615</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-686">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="367-点播播放-692">
+      <data key="d6">0.225</data>
+      <data key="d7">接口：http://server:port/adc/sdk/vod_play应用参数说明：</data>
+      <data key="d8" />
+      <data key="d9">chunk-27cb7549edaa9efed84511e0</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-697">
+      <data key="d6">0.55</data>
+      <data key="d7">正确调用后的返回示例： { "retCode":0,"result":"success" } 错误返回示例 { "retCode":40004,"result":"failed", "retInfo":"设备不在线" }</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="369-广告更名-701">
+      <data key="d6">0.21</data>
+      <data key="d7">http://server:port/adc/sdk/advert_editname</data>
+      <data key="d8" />
+      <data key="d9">chunk-b60b3ceaa5206d908a0e2008</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-704">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="370-素材更名-709">
+      <data key="d6">0.22</data>
+      <data key="d7">http://server:port/adc/sdk/material_editname</data>
+      <data key="d8" />
+      <data key="d9">chunk-d488e47dcc4b777c6c25ee30</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-712">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="371-获取设备参数-717">
+      <data key="d6">0.24</data>
+      <data key="d7">http://server:port/adc/sdk/getClientParam应用参数说明：</data>
+      <data key="d8" />
+      <data key="d9">chunk-fbd4afd170c7ac6ff71f6b37</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="3应用接口-21" target="返回说明-720">
+      <data key="d6">0.055</data>
+      <data key="d7">正确调用后的返回示例：</data>
+      <data key="d8" />
+      <data key="d9">chunk-f0dd5e8ceb1dac6ed133afa8</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="markdown_pathmd-root" target="4错误码-pmb-8-原因说明-725">
+      <data key="d6">1.2</data>
+      <data key="d7">错误码 0 成功（无错误） 错误码 40000 未知错误 错误码 40001 access_token 或 cMark 或 userKey 参数不正确 错误码 40002 设备不存在（用户设备列表不存在此 cMark 设备） 错误码 40003 cMark 错误（用户设备列表不存在此设备 cMark） 错误码 40004 设备不在线 错误码 40005 设备未录入（无错误） 错误码 40006 发送控制命令失败 错误码 40008 设备忙（其他用户正在操作设备） 错误码 40</data>
+      <data key="d8" />
+      <data key="d9">chunk-78a810a74c0178777e486692</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="markdown_pathmd-root" target="5附录-728">
+      <data key="d6">0.02</data>
+      <data key="d7">5、附录</data>
+      <data key="d8" />
+      <data key="d9">chunk-9c878c1f81e48a6f1daade93</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+    <edge source="markdown_pathmd-root" target="6结束-729">
+      <data key="d6">0.05</data>
+      <data key="d7">感谢对满天星的关注！</data>
+      <data key="d8" />
+      <data key="d9">chunk-3476211b4e985fd616093870</data>
+      <data key="d10">markdown_path.md</data>
+      <data key="d11">1755741954</data>
+    </edge>
+  </graph>
+</graphml>
