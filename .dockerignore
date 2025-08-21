@@ -1,0 +1,23 @@
+# Ignore VCS
+.git
+.gitignore
+
+# Python caches
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+# Local envs and OS files
+backend/.venv
+venv
+.env
+.DS_Store
+
+# Large runtime data (mount at runtime)
+storage
+uploads
+
+# Editors
+.vscode
+.idea
