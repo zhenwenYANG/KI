@@ -366,13 +366,31 @@ def sections_to_nodes_edges(sections: List[ParsedSection], file_name: str, conte
             }
         })
 
+    # Build a set of valid node anchors (only nodes that were actually created)
+    valid_node_anchors = {n["anchor"] for n in nodes}
+    
+    # Helper function to find the nearest valid ancestor node
+    def find_valid_ancestor(anchor: Optional[str]) -> Optional[str]:
+        if anchor is None:
+            return None
+        if anchor in valid_node_anchors:
+            return anchor
+        # Find the section with this anchor and trace up to parent
+        sec = anchor_to_section.get(anchor)
+        if sec and sec.parent_anchor:
+            return find_valid_ancestor(sec.parent_anchor)
+        return None
+    
     # Build edges (parent-child)
     for sec in sections:
         if getattr(sec, "is_node", None) is False:
             continue
         if sec.parent_anchor is None:
             continue
-        parent = sec.parent_anchor
+        # Find the actual valid parent node (may need to trace up if parent was skipped)
+        parent = find_valid_ancestor(sec.parent_anchor)
+        if parent is None:
+            continue  # Skip edge if no valid parent found
         description = sec.edge_description or _derive_edge_description(sec)
         weight = max(0.0, min(10.0, len(description) / 200.0))
         edges.append({
@@ -400,17 +418,19 @@ def sections_to_nodes_edges(sections: List[ParsedSection], file_name: str, conte
             if s.anchor == root_id:
                 continue
             if s.anchor not in children_with_edge:
+                # Find the actual valid parent node
+                parent = find_valid_ancestor(s.parent_anchor) or root_id
                 description = s.edge_description or _derive_edge_description(s)
                 weight = max(0.0, min(10.0, len(description) / 200.0))
                 edges.append({
-                    "source": s.parent_anchor or root_id,
+                    "source": parent,
                     "target": s.anchor,
                     "description": description,
                     "d": {
                         "d6": float(weight),
                         "d7": description,
                         "d8": "",
-                        "d9": generate_chunk_id(f"{file_name}:{s.parent_anchor or root_id}->{s.title}"),
+                        "d9": generate_chunk_id(f"{file_name}:{parent}->{s.title}"),
                         "d10": file_name,
                         "d11": now,
                     }
