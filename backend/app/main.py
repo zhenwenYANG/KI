@@ -288,8 +288,9 @@ def sections_to_nodes_edges(sections: List[ParsedSection], file_name: str, conte
 
     # Build nodes
     for sec in sections:
-        # 若明确标记为非节点（如列表项/步骤），将其文本合并到父节点并跳过节点创建
-        if getattr(sec, "is_node", None) is False:
+        # 若明确标记为非节点（如列表项/步骤），将其文本合并到父节点并跳过节点创建。
+        # 但对于根节点（level==0），始终保留，确保图中存在根节点。
+        if sec.level != 0 and getattr(sec, "is_node", None) is False:
             parent_anchor = getattr(sec, "parent_anchor", None)
             if parent_anchor and parent_anchor in anchor_to_section:
                 parent = anchor_to_section[parent_anchor]
