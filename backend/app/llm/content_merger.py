@@ -145,27 +145,31 @@ def prepare_merge_analysis(sections: List[ParsedSection], content_list: List[Dic
 
 
 def is_numbered_item(title: str) -> bool:
-    """检查是否为编号列表项（更严格的判断）"""
+    """检查是否为编号列表项（更严格的判断）
+    
+    这个函数用于识别正文中的编号列表项，不应该识别为独立节点
+    注意：markdown标题（#开头）已经在parser阶段处理，不会进入此函数
+    """
     title = title.strip()
     
-    # 排除明显的标题格式
+    # 排除明显的章节标题格式
     if re.match(r'^[1-9]\d*\.\d+', title):  # 如"4.1", "4.5.3"
         return False
-    if re.match(r'^[1-9]\d*\s+[总术基检钢锈监基附]', title):  # 如"4 混凝土保护层..."
+    if re.match(r'^第[一二三四五六七八九十百千万\d]+章', title):  # 如"第一章"
+        return False
+    if re.match(r'^第[一二三四五六七八九十百千万\d]+节', title):  # 如"第一节"
         return False
     if title.startswith('附录'):
         return False
-    if len(title) < 5:  # 太短的可能是标题
+    if len(title) < 3:  # 太短的不判断
         return False
         
-    # 严格的编号列表项模式
+    # 识别编号列表项的模式（这些是正文内容，不是标题）
     patterns = [
-        r'^[1-9][、：:)]',      # "1、" 或 "1:" 或 "1)"
-        r'^（[1-9]）',           # "（1）"
-        r'^\([1-9]\)',         # "(1)"
-        r'^[1-9]\s*[认为无当混饰应宜不必可需][^\s]*',  # "1认为..." "2无设计..." 等
-        r'^[一二三四五六七八九十]+[、：:.]\s+\S+',   # 中文数字编号
-        r'^[1-9](?=[^\d\s])',   # 紧凑样式：数字后直接跟汉字，如"1采用"
+        r'^第[一二三四五六七八九十百千万\d]+条\s',     # "第一条 "
+        r'^[1-9]\d*[、．。：:）)]\s*\S',              # "1、" "1." "1：" "1)"
+        r'^[(（][1-9\d]+[)）]\s*\S',                  # "（1）" "(1)"
+        r'^[一二三四五六七八九十]+[、．。：:）)]\s*\S', # "一、" "二、"
     ]
     
     for pattern in patterns:
@@ -266,79 +270,27 @@ def generate_single_page_refs(section: ParsedSection, content_map: Dict[int, Dic
 
 
 def apply_fallback_merge(sections: List[ParsedSection], content_list: List[Dict[str, Any]]) -> List[ParsedSection]:
-    """fallback：基于规则的合并方式（更保守的策略）"""
-    print("🔄 使用保守的规则方式进行内容合并...")
+    """fallback：基于规则的合并方式（更保守的策略）
     
-    result_sections = []
-    i = 0
+    注意：由于现在parser只识别markdown标题（#开头），
+    所以sections中应该都是真正的标题节点，不需要再合并。
+    这个函数主要用于处理历史遗留的或特殊情况。
+    """
+    print("🔄 检查是否有需要合并的编号列表项...")
+    
     content_map = {item.get("page_idx", -1): item for item in content_list}
     
-    while i < len(sections):
-        current = sections[i]
-        
-        # 只有在非常明确的情况下才进行合并
-        if current.level > 0:
-            children_to_merge = []
-            j = i + 1
-            
-            # 查找紧邻的编号列表项（最多合并10个，避免过度合并）
-            consecutive_count = 0
-            while j < len(sections) and consecutive_count < 10:
-                next_section = sections[j]
-                
-                # 检查是否为明确的编号列表项
-                # 当父标题是“说明/用词说明/要求/步骤”等枚举/说明类标题时，更倾向于把编号项并回父节点
-                parent_is_enumerative = any(kw in (current.title or '') for kw in ['说明', '用词说明', '用词', '要求', '步骤', '如下', '下列'])
-                if (
-                    is_numbered_item(next_section.title) and 
-                    next_section.level >= current.level and  # 允许同级紧邻编号项并入（针对“1）… 2）…”一串规则）
-                    not re.match(r'^[1-9]\d*\.\d+', next_section.title) and  # 排除小节标题
-                    (parent_is_enumerative or next_section.level > current.level)
-                ):
-                    
-                    children_to_merge.append(next_section)
-                    consecutive_count += 1
-                    j += 1
-                else:
-                    break
-            
-            # 只有在找到明确的编号列表项时才合并
-            if children_to_merge and len(children_to_merge) <= 10:
-                # 合并内容
-                merged_content = current.content or ""
-                if merged_content:
-                    merged_content += "\n\n"
-                
-                for child in children_to_merge:
-                    merged_content += f"{child.title}\n"
-                    if child.content:
-                        merged_content += child.content + "\n"
-                
-                current.content = merged_content.strip()
-                
-                # 生成page_refs
-                page_refs = generate_page_refs_for_merged_content(current, children_to_merge, content_map)
-                setattr(current, 'page_refs', page_refs)
-                
-                print(f"✓ 保守合并: {current.title} <- {len(children_to_merge)} 个编号项")
-                
-                # 跳过已合并的子项
-                i = j
+    # 为所有节点生成page_refs
+    for section in sections:
+        if not hasattr(section, 'page_refs') or not getattr(section, 'page_refs'):
+            if section.level == 0:
+                setattr(section, 'page_refs', "")
             else:
-                # 为单个节点生成page_refs
-                if not hasattr(current, 'page_refs'):
-                    page_refs = generate_single_page_refs(current, content_map)
-                    setattr(current, 'page_refs', page_refs)
-                i += 1
-        else:
-            # 根节点
-            if not hasattr(current, 'page_refs'):
-                setattr(current, 'page_refs', "")
-            i += 1
-        
-        result_sections.append(current)
+                page_refs = generate_single_page_refs(section, content_map)
+                setattr(section, 'page_refs', page_refs)
     
-    return result_sections
+    print(f"✓ 已为 {len(sections)} 个节点生成page_refs")
+    return sections
 
 
 def enhance_nodes_with_neighbor_info(sections: List[ParsedSection]) -> List[ParsedSection]:

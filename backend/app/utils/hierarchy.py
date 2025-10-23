@@ -6,12 +6,12 @@ from .anchors import slugify_title
 
 def normalize_hierarchy(sections: List[ParsedSection]) -> List[ParsedSection]:
     """
-    Normalize levels so that:
+    Normalize hierarchy so that:
     - Root remains level 0
-    - Minimal positive level becomes 1
-    - No jumps > 1 between consecutive headings (smooth down to prev_level+1)
-    - Parent of each heading is the nearest previous heading with (level-1);
-      if none, parent is the root.
+    - Headings maintain their markdown levels (1-6)
+    - Parent of each heading is determined by stack-based hierarchy
+    - Level 1 headings connect to root
+    - Level N headings connect to the nearest previous heading at level N-1
     """
     if not sections:
         return sections
@@ -26,31 +26,37 @@ def normalize_hierarchy(sections: List[ParsedSection]) -> List[ParsedSection]:
     if not headings:
         return sections
 
-    # Shift minimal level to 1
-    min_level = min(s.level for s in headings)
-    shift = max(0, min_level - 1)
-    if shift:
-        for s in headings:
-            s.level = max(1, s.level - shift)
-
-    # Smooth jumps and rebuild parents using a stack; also demote non-node items into content
+    # Build proper parent-child relationships using a stack
+    # Stack maintains the current ancestor chain
     stack: List[ParsedSection] = []
+    
     for s in headings:
-        # If this section is marked is_node=False (e.g., a numbered list item like '1 …'), append to parent content
-        if getattr(s, "is_node", None) is False:
+        # Skip non-node items (merge them into parent content)
+        if getattr(s, "is_node", True) is False:
             parent = stack[-1] if stack else None
             if parent is not None:
-                # append its title text as a paragraph into parent content
+                # Append title and content to parent's content
                 para = s.title.strip()
-                parent.content = (parent.content + ("\n\n" if parent.content else "") + para) if para else parent.content
-            # skip adding to stack tree
+                if s.content:
+                    para += "\n" + s.content.strip()
+                if para:
+                    parent.content = (parent.content + "\n\n" if parent.content else "") + para
             continue
-        prev_level = stack[-1].level if stack else 0
-        if s.level > prev_level + 1:
-            s.level = prev_level + 1
+        
+        # Pop stack until we find the correct parent level
+        # Parent should be the nearest section with level = current_level - 1
         while stack and stack[-1].level >= s.level:
             stack.pop()
-        s.parent_anchor = stack[-1].anchor if stack else root_anchor
+        
+        # Determine parent
+        if stack:
+            # Parent is the last item in stack (should be level-1)
+            s.parent_anchor = stack[-1].anchor
+        else:
+            # No parent in stack, connect to root
+            s.parent_anchor = root_anchor
+        
+        # Add current section to stack
         stack.append(s)
 
     return sections

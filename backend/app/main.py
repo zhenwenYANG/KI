@@ -24,6 +24,7 @@ from .llm.validator import validate_and_fix_sections, refine_nodes_with_llm
 from .llm.combined_structurer import infer_sections_from_md_and_json
 from .llm.content_merger import merge_enumerated_items_with_llm, enhance_nodes_with_neighbor_info
 from .llm.enhanced_validator import enhance_nodes_with_llm_context
+from .llm.edge_validator import validate_and_correct_edges
 from .utils.refine import align_with_markdown, should_align_with_markdown, enforce_numeric_chapter_boundaries
 
 
@@ -488,45 +489,64 @@ def build_graph_from_local(md_path: str, json_path: str, out_path: str) -> Dict[
     except Exception:
         content_list_data = []
 
-    print("🚀 开始DeepSeek增强的多阶段处理...")
+    print("🚀 开始多阶段文档处理...")
     
-    # Phase 1: 基础解析
+    # Phase 1: 基础解析 - 优先使用markdown原生解析
     print("📖 Phase 1: 基础文档解析...")
-    sections = infer_sections_from_md_and_json(md_text, json_text, md_file_name)
-    md_titles = {s.title for s in parse_markdown_document(md_text, "markdown") if s.level >= 1}
-    if not sections:
-        sections = infer_sections_from_json_path(json_text, md_file_name)
-    if not sections:
-        sections = parse_content_list_json(json_text, md_file_name)
-    # New: If no headings at all, build paragraph chain with LLM titling
-    if sections and not document_has_headings(sections):
-        paragraph_sections = build_paragraph_chain_with_llm(md_text, md_file_name)
-        if paragraph_sections:
-            sections = paragraph_sections
+    
+    # 首先尝试直接解析markdown结构（这是最准确的方式）
+    sections = parse_markdown_document(md_text, md_file_name)
+    md_titles = {s.title for s in sections if s.level >= 1}
+    
+    # 如果markdown没有标题结构，尝试其他方式
+    if not md_titles:
+        print("  ℹ️  Markdown无标题结构，尝试其他解析方式...")
+        sections = infer_sections_from_md_and_json(md_text, json_text, md_file_name)
+        if not sections:
+            sections = infer_sections_from_json_path(json_text, md_file_name)
+        if not sections:
+            sections = parse_content_list_json(json_text, md_file_name)
+        # New: If no headings at all, build paragraph chain with LLM titling
+        if sections and not document_has_headings(sections):
+            paragraph_sections = build_paragraph_chain_with_llm(md_text, md_file_name)
+            if paragraph_sections:
+                sections = paragraph_sections
+    else:
+        print(f"  ✓ 成功解析markdown结构：{len(sections)}个节点，{len(md_titles)}个标题")
 
     # Phase 2: 基础结构规范化
     print("🔧 Phase 2: 结构规范化...")
-    sections = normalize_hierarchy(sections)
+    # 对于markdown文档，parent_anchor已在parse阶段正确设置，跳过normalize_hierarchy和enforce_numeric_chapter_boundaries
+    if not md_titles:
+        sections = normalize_hierarchy(sections)
     sections = collapse_toc_sections(sections)
     if md_titles and should_align_with_markdown(sections, md_titles):
         sections = align_with_markdown(sections, md_titles)
-    sections = enforce_numeric_chapter_boundaries(sections)
+    # 对于markdown文档，跳过enforce_numeric_chapter_boundaries，避免破坏已建立的层级关系
+    if not md_titles:
+        sections = enforce_numeric_chapter_boundaries(sections)
     
     # Phase 3: LLM节点精炼
     print("🧠 Phase 3: LLM节点精炼...")
     try:
         sections = refine_nodes_with_llm(sections, md_text)
-        sections = normalize_hierarchy(sections)
+        # 对于markdown文档，parent_anchor已在parse阶段正确设置，跳过normalize_hierarchy
+        if not md_titles:
+            sections = normalize_hierarchy(sections)
     except Exception as e:
         print(f"LLM节点精炼失败: {e}")
 
-    # Phase 4: 智能层级修正
-    print("🎯 Phase 4: 智能层级修正...")
-    try:
-        from .utils.hierarchy_fix import fix_document_hierarchy
-        sections = fix_document_hierarchy(sections)
-    except Exception as e:
-        print(f"层级修正失败: {e}")
+    # Phase 4: 智能层级修正（仅对非markdown源文档）
+    # 对于markdown文档，层级关系已经在parse阶段正确建立，无需额外修正
+    if not md_titles:
+        print("🎯 Phase 4: 智能层级修正...")
+        try:
+            from .utils.hierarchy_fix import fix_document_hierarchy
+            sections = fix_document_hierarchy(sections)
+        except Exception as e:
+            print(f"层级修正失败: {e}")
+    else:
+        print("🎯 Phase 4: 跳过层级修正（markdown结构已正确）")
     
     # Phase 5: 智能内容合并（编号列表项合并到父节点）
     print("🔄 Phase 5: 智能内容合并（关键阶段）...")
@@ -542,19 +562,29 @@ def build_graph_from_local(md_path: str, json_path: str, out_path: str) -> Dict[
         print(f"LLM上下文增强失败: {e}")
 
     # Phase 5.6: 规则兜底 - 将枚举/说明类父节点下的编号项强制标记为非节点
+    # 注意：只对markdown解析阶段已经识别为节点的内容进行检查
+    # 不应该影响正常的章节标题（如 "5 实验室和设备"）
     import re as _re
     def _is_enumerative_parent_title(title: str) -> bool:
         t = (title or '').strip()
         t_norm = ''.join(t.split())
         cues = ['如下', '下列', '步骤', '准备工作', '要求', '应', '方法', '注意事项', '说明', '用词说明', '用词', '释义']
         return t.endswith('：') or any(c in t_norm for c in cues)
-    _list_item_pat = _re.compile(r"^\s*(?:\(?\d+\)?[、\.．\)：:]\s+|\d+\s+|[一二三四五六七八九十]+[、\.．]\s+)\S+")
-    _compact_item_pat = _re.compile(r"^[1-9][^\d\s]{0,2}(采用|应|宜|不应|必须|可以|需|需要|根据|将|测量|记录|标记|固定)")
+    
+    # 更严格的列表项模式，排除章节标题（如 "5 实验室和设备"）
+    # 只匹配真正的列表项格式：第一条、（一）、1、等
+    _list_item_pat = _re.compile(r"^(?:第[一二三四五六七八九十百千万\d]+条|[（(]\d+[)）]|[一二三四五六七八九十]+[、．])\s")
+    _compact_item_pat = _re.compile(r"^[1-9][、．：:）)]\s")
+    
     # Build parent map
     anchor_to_sec = {s.anchor: s for s in sections}
     for s in sections:
+        # 跳过根节点和一级标题（它们不应该被标记为非节点）
+        if s.level <= 1:
+            continue
         if s.parent_anchor and s.parent_anchor in anchor_to_sec:
             parent = anchor_to_sec[s.parent_anchor]
+            # 只有当父节点明确是枚举类型时，才检查子节点
             if _is_enumerative_parent_title(parent.title):
                 title = (s.title or '').strip()
                 if _list_item_pat.match(title) or _compact_item_pat.match(title):
@@ -568,11 +598,29 @@ def build_graph_from_local(md_path: str, json_path: str, out_path: str) -> Dict[
         print(f"邻节点信息添加失败: {e}")
 
     print("🎉 DeepSeek增强处理完成!")
+    
+    # Phase 7: LLM验证和修正边连接
+    # 对于markdown文档，使用LLM基于原文验证边连接的正确性
+    if md_titles:
+        try:
+            sections = validate_and_correct_edges(sections, md_text)
+        except Exception as e:
+            print(f"  ⚠️ 边连接验证失败: {e}")
+
+    # Debug: 检查sections数量
+    print(f"📊 调用sections_to_nodes_edges前: {len(sections)}个sections")
+    sec_5_check = next((s for s in sections if s.title == '5 实验室和设备'), None)
+    if sec_5_check:
+        print(f"   ✓ '5 实验室和设备' 存在, is_node={getattr(sec_5_check, 'is_node', None)}")
+    else:
+        print(f"   ❌ '5 实验室和设备' 不存在")
 
     # Build nodes/edges and write GraphML with enhanced content_list support  
     graph_data = sections_to_nodes_edges(sections, md_file_name, content_list_data)
     nodes = graph_data["nodes"]
     edges = graph_data["edges"]
+    
+    print(f"📊 sections_to_nodes_edges输出: {len(nodes)}个nodes, {len(edges)}条edges")
 
     # Ensure task-scoped output under storage root when writing to storage root directly
     storage_root = settings.STORAGE_DIR
